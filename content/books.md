@@ -22,6 +22,8 @@ sections:
 
         Open access in the Lesya Ukrainka Volyn National University institutional repository (eVNUIR).
 
+        - **Propaedeutics of internal medicine, in 2 books. Book 1: manual for laboratory classes — student's book** — O. K. Yakovenko, O. P. Romanchuk, A. M. Hrytsiuk, V. Ye. Lavryniuk, N. S. Chursina, T. H. Maievska. Lviv: FOP Marchenko T. V., 2026, 648 pp. ISBN 978-617-8996-32-1 (set 978-617-8996-34-5). The set covers the full laboratory course of the discipline: 27 classes, 180 hours, 6 ECTS credits. [eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/32088)
+        - **Propaedeutics of internal medicine, in 2 books. Book 2: manual for laboratory classes — teacher's book** — O. K. Yakovenko, O. P. Romanchuk, A. M. Hrytsiuk, V. Ye. Lavryniuk, T. H. Maievska, D. S. Omelianchuk. Lviv: FOP Marchenko T. V., 2026, 322 pp. ISBN 978-617-8996-33-8 (set 978-617-8996-34-5). [eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/32057)
         - **Propaedeutics of internal medicine** — manual for students of specialty 221 Dentistry; O. K. Yakovenko, O. P. Romanchuk, A. M. Hrytsiuk, K. M. Redko, B. O. Martyniuk, I. M. Sichkaruk. Lviv: FOP Marchenko T. V., 2026, 597 pp. ISBN 978-617-8682-83-5. [eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/31971) · [references](/books/propaedeutics-dentistry-2026/)
         - **Propaedeutics of internal medicine: subjective examination in clinical practice** — manual; O. P. Romanchuk, O. K. Yakovenko, N. D. Sydor. Lesya Ukrainka Volyn National University, Lutsk, 2025, 217 pp. [eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/27370) · [references](/books/propaedeutics-subjective-2025/)
 
