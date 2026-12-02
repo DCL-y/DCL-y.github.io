@@ -17,7 +17,9 @@ bio: |
   rehabilitation. His research applies spiroarteriocardiorhythmography (SACR) to the
   simultaneous assessment of cardiac, vascular and respiratory regulation in elite
   athletes, in patients with arterial hypertension and cardiovascular disease, and
-  in people undergoing rehabilitation after injury.
+  in people undergoing rehabilitation after injury. He is Associate Editor of Frontiers in
+  Network Physiology (Network Physiology of Exercise) and Deputy Editor-in-Chief of Physical
+  Rehabilitation and Recreational Health Technologies.
 
 affiliations:
   - name: Lesya Ukrainka Volyn National University, Department of Internal and Family Medicine
@@ -35,12 +37,15 @@ links:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=meCsBDEAAAAJ
     label: Google Scholar
-  - icon: hero/link
+  - icon: academicons/scopus
     url: https://www.scopus.com/authid/detail.uri?authorId=55344884100
     label: Scopus
-  - icon: hero/link
+  - icon: academicons/clarivate
     url: https://www.webofscience.com/wos/author/record/M-8661-2013
     label: Web of Science
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Oleksandr-Romanchuk
+    label: ResearchGate
   - icon: brands/github
     url: https://github.com/DCL-y
     label: GitHub
