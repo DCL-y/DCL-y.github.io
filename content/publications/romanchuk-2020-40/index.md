@@ -5,7 +5,7 @@ authors:
 - O. P. Romanchuk
 - O. V. Guzii
 date: '2020-01-01'
-publishDate: '2026-11-24T16:26:37.988106Z'
+publishDate: '2026-12-04T16:14:27.030775Z'
 publication_types:
 - article-journal
 publication: '*International Journal of Education and Science*'

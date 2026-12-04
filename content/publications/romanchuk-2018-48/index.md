@@ -5,7 +5,7 @@ authors:
 - Ya. I. Bazhora
 - O. P. Romanchuk
 date: '2018-11-01'
-publishDate: '2026-11-24T16:26:38.041613Z'
+publishDate: '2026-12-04T16:14:27.465718Z'
 publication_types:
 - article-journal
 publication: '*Ukraïnsʹkij žurnal medicini, bìologìï ta sportu*'

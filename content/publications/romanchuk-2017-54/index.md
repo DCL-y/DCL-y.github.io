@@ -5,7 +5,7 @@ authors:
 - B. O. Bukhovets
 - O. P. Romanchuk
 date: '2017-08-01'
-publishDate: '2026-11-24T16:26:38.080932Z'
+publishDate: '2026-12-04T16:14:27.540041Z'
 publication_types:
 - article-journal
 publication: '*Ukraïnsʹkij žurnal medicini, bìologìï ta sportu*'
