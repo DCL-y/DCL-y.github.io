@@ -8,9 +8,32 @@ authors:
 - Yuliya Kalmykova
 - Oleksandr Romanchuk
 date: '2026-08-01'
-publishDate: '2026-11-24T16:26:37.799469Z'
+publishDate: '2026-12-04T16:14:26.517867Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'
 doi: 10.15391/prrht.2026-11(4).01
+abstract: Purpose. Accessible resting and functional-test indices are widely used
+  to monitor athletes, yet whether their interrelations are independent of body size
+  and differ by autonomic tone across game sports is unknown. We compared morphofunctional,
+  cardiovascular and autonomic indicators of athletes of five game sports and tested
+  the interrelations of these indicators, including adjustment for body size and stratification
+  by autonomic-regulation type. Materials & Methods. In a cross-sectional design,
+  206 qualified male athletes of five game sports (water polo, basketball, volleyball,
+  handball, football) underwent anthropometry, spirometry, handgrip dynamometry, resting
+  blood pressure measurement and the Martinet–Kushelevsky functional test (20 squats
+  in 30 s). Classical indices (body mass index, vital index, Pignet, Robinson, Kerdo,
+  Baevsky adaptation potential) and cardiovascular reactivity/recovery indices were
+  computed. Kruskal–Wallis tests with epsilon-squared effect size, Spearman correlations
+  with Benjamini–Hochberg correction, partial correlations adjusted for age and body
+  mass, and separate correlations within sympathico- and parasympathicotonic subgroups
+  (Kerdo sign) were applied; a sensitivity power analysis was performed. Results.
+  Groups differed in most indicators, mostly with large effects. Of 300 pairs, 155
+  associations were significant (FDR<0.05). Lower resting heart rate related to a
+  stronger heart-rate response, and reactivity to the completeness of recovery; these
+  autonomic–recovery associations persisted after adjustment for age and body mass,
+  whereas anthropometric–respiratory links were partly body-size-mediated. Several
+  associations were more pronounced in parasympathicotonics. Conclusions. Accessible
+  indices carry non-redundant, tone-dependent information about athletes’ functional
+  state, supporting their combined, autonomic-type-stratified interpretation in monitoring.
 ---

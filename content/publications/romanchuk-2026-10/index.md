@@ -8,7 +8,7 @@ authors:
 - Oleksandr Romanchuk
 - Jordana Barbosa-Silva
 date: '2026-07-01'
-publishDate: '2026-11-24T16:26:37.786004Z'
+publishDate: '2026-12-04T16:14:26.506530Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Sports and Active Living*'
