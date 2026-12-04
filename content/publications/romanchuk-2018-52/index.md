@@ -4,7 +4,7 @@ title: Indications of the Level Individual Cardiovascular and Respiratory Homeos
 authors:
 - A. P. Romanchuk
 date: '2018-06-01'
-publishDate: '2026-11-24T16:26:38.067809Z'
+publishDate: '2026-12-04T16:11:47.442176Z'
 publication_types:
 - article-journal
 publication: '*Biomedical Journal of Scientific &amp; Technical Research*'

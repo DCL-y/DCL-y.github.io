@@ -6,7 +6,7 @@ authors:
 - Yaroslav Svyshch
 - Oksana Guzii
 date: '2026-09-01'
-publishDate: '2026-11-24T16:26:37.722197Z'
+publishDate: '2026-12-04T16:11:47.141758Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'
