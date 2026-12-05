@@ -18,6 +18,10 @@ sections:
         - **Physical rehabilitation and sports medicine** — manual, 2026. [DOI: 10.35668/978-617-8682-75-0](https://doi.org/10.35668/978-617-8682-75-0) · [landing page](https://dcl-y.github.io/physical-rehabilitation-sports-medicine-2026/) · [open access in eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/31496)
         - **Epidemiology and principles of evidence-based medicine** — textbook (with O. K. Yakovenko and A. M. Hrytsiuk), 2026. [DOI: 10.35668/978-617-574-349-2](https://doi.org/10.35668/978-617-574-349-2) · [landing page](https://dcl-y.github.io/epidemiology-evidence-based-medicine-2026/) · [open access in eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/31497)
 
+        ### Textbook chapters
+
+        - **Sports medicine** — textbook; Ye. L. Mykhaliuk, V. V. Klapchuk, H. L. Apanasenko, O. P. Romanchuk; edited by Ye. L. Mykhaliuk. Lviv: FOP Marchenko T. V., 2025. Chapters by O. P. Romanchuk: pp. 117–138 and 223–244. ISBN 978-617-8194-81-9.
+
         ### Other teaching manuals
 
         Open access in the Lesya Ukrainka Volyn National University institutional repository (eVNUIR).
