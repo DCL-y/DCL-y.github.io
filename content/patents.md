@@ -1,0 +1,42 @@
+---
+title: 'Patents'
+description: 'Patents of Ukraine (inventions and utility models) by Oleksandr P. Romanchuk and co-authors, 1998–2016: methods for assessing homeostasis, cardiorespiratory and functional state in athletes, rehabilitation and arterial hypertension.'
+date: 2026-12-06
+type: landing
+
+sections:
+  - block: markdown
+    id: patents
+    content:
+      title: 'Patents'
+      subtitle: ''
+      text: |-
+        Patents of Ukraine for inventions and utility models. Bibliographic data follow the register *Inventions (utility models) in Ukraine* of the Ukrainian National Office for Intellectual Property and Innovations (sis.nipo.gov.ua); co-inventors are listed in the order of the register, with their names in Ukrainian. English titles are the register's official English titles.
+
+        ### Arterial hypertension
+
+        - **Спосіб визначення ефективності антигіпертензивної фармакотерапії первинної артеріальної гіпертензії** (Method for assessment of efficacy of antihypertensive pharmacotherapy of primary arterial hypertension) — В. А. Штанько, М. Ю. Маріш, О. П. Романчук, Г. Б. Теслюк. Patent of Ukraine for invention UA 110580; application a201413385, filed 12.12.2014; published 12.01.2016, Bull. No. 1. Proprietor: Odesa National Medical University.
+        - **Спосіб визначення ефективності антигіпертензивної фармакотерапії первинної артеріальної гіпертензії** (Method of determining the efficiency of antihypertensive pharmacotherapy of primary arterial hypertension) — В. А. Штанько, М. Ю. Маріш, О. П. Романчук, Г. Б. Теслюк. Patent of Ukraine for utility model UA 99243; application u201413316, filed 12.12.2014; published 25.05.2015, Bull. No. 10. Proprietor: Odesa National Medical University. Parallel application to UA 110580.
+        - **Спосіб діагностики особливостей нервово-м'язової регуляції у хворих на есенціальну артеріальну гіпертензію** (Method for diagnosing state of nervous-muscular regulation in patients with essential arterial hypertension) — В. А. Штанько, М. Ю. Маріш, О. П. Романчук. Patent of Ukraine UA 105757; application u201213049, filed 16.11.2012; published 10.06.2014, Bull. No. 11. Proprietor: Odesa National Medical University.
+        - **Спосіб визначення ефективності антигіпертензивної терапії у хворих на первинну артеріальну гіпертензію** (Method for assessing effectiveness of antihypertensive therapy in patients with primary arterial hypertension) — В. А. Штанько, М. Ю. Маріш, О. П. Романчук. Patent of Ukraine for invention UA 104542; application a201300788, filed 23.01.2013; published 10.02.2014, Bull. No. 3. Proprietor: Odesa National Medical University.
+
+        ### Children of preschool age
+
+        - **Спосіб оцінки фізичної підготовленості дітей дошкільного віку** (Method for evaluation of physical fitness of preschool children) — В. В. Бєсєда, О. П. Романчук. Patent of Ukraine for utility model UA 77988; application u201207533, filed 20.06.2012; published 11.03.2013, Bull. No. 5.
+        - **Спосіб оцінки м'язового тонусу у дітей дошкільного віку** (Method for estimation of myotonus in children of preschool age) — В. В. Бєсєда, О. П. Романчук. Patent of Ukraine for utility model UA 67296; application u201109526, filed 29.07.2011; published 10.02.2012, Bull. No. 3.
+
+        ### Functional state, homeostasis and rehabilitation
+
+        - **Спосіб оцінки функціонального стану організму спортсменів за Романчуком** (Romanchuk's method for assessing functional state of sportsmen) — О. П. Романчук. Patent of Ukraine for invention UA 81950; application a200510897, filed 17.11.2005; published 25.02.2008, Bull. No. 4.
+        - **Спосіб визначення ниркового гомеостазу** (Method for assessing renal homeostasis) — А. В. Паненко, О. П. Романчук. Patent of Ukraine for utility model UA 14177; application u200508617, filed 09.09.2005; published 15.05.2006, Bull. No. 5. Proprietor: Ukrainian Research Institute of Medical Rehabilitation and Health Resorts.
+        - **Спосіб визначення стану гомеостазу** (Method for determining the state of homeostasis) — К. Д. Бабов, А. В. Паненко, Л. О. Носкін, С. Б. Ланда, О. П. Романчук. Patent of Ukraine for utility model UA 13592; application u200508618, filed 09.09.2005; published 17.04.2006, Bull. No. 4. Proprietor: Ukrainian Research Institute of Medical Rehabilitation and Health Resorts.
+        - **Спосіб визначення ефективності лікувально-реабілітаційних заходів** (Method for assessing efficacy of treatment and rehabilitation measures) — К. Д. Бабов, А. В. Паненко, О. П. Романчук. Patent of Ukraine for utility model UA 13615; application u200508930, filed 20.09.2005; published 17.04.2006, Bull. No. 4. Proprietor: Ukrainian Research Institute of Medical Rehabilitation and Health Resorts.
+        - **Спосіб визначення функціонального напруження кардіореспіраторної системи** (Method for determining the functional state of the cardiorespiratory system) — К. Д. Бабов, А. В. Паненко, Л. О. Носкін, В. В. Півоваров, О. П. Романчук. Patent of Ukraine for utility model UA 12605; application u200508110, filed 17.08.2005; published 15.02.2006, Bull. No. 2. Proprietor: Ukrainian Research Institute of Medical Rehabilitation and Health Resorts.
+        - **Спосіб визначення функціонального стану системи зовнішнього дихання** (Method for determining the functional state of the external respiration system) — А. В. Паненко, О. П. Романчук. Patent of Ukraine for utility model UA 12604; application u200508107, filed 17.08.2005; published 15.02.2006, Bull. No. 2. Proprietor: Ukrainian Research Institute of Medical Rehabilitation and Health Resorts.
+        - **Спосіб визначення рівня гомеостатичних зсувів у спортсменів** (Method for assessment of homeostatic shifts in body of sportsman) — В. С. Соколовський, О. П. Романчук, Д. Ю. Андронов, І. І. Бондарєв. Declarative patent of Ukraine for invention UA 34077; application 99062986, filed 01.06.1999; published 15.02.2001, Bull. No. 1. Proprietor: Odesa State Medical University.
+        - **Спосіб діагностики змін гомеостазу у спортсменів-чоловіків, що спеціалізуються у бігу на понаддовгі дистанції** (Method for diagnostics of homeostasis changes in sportsman-men specialized on long-distance races) — В. С. Соколовський, Т. В. Сочинська, О. Л. Плакида, Ю. О. Перевощиков, О. П. Романчук. Declarative patent of Ukraine for invention UA 30959; application 98063299, filed 24.06.1998; published 15.12.2000, Bull. No. 7. Proprietor: Odesa State Medical University.
+
+        See also: [Books and manuals](/books/) · [Publications in Ukrainian journals](/ukrainian-journals/)
+    design:
+      columns: '1'
+---
