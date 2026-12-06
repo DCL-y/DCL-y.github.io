@@ -52,6 +52,7 @@ sections:
         - **[Research](/research/)** — methods and current lines of work
         - **[Publications](/publications/)** — complete list of journal articles, with DOIs
         - **[Ukrainian journals](/ukrainian-journals/)** — articles indexed by the Vernadsky National Library of Ukraine, with full-text links
+        - **[Zenodo archive](/zenodo/)** — open-access copies of articles and conference papers deposited on Zenodo
         - **[Books and manuals](/books/)** — monographs and teaching editions, each with a DOI and an open landing page
         - **[Patents](/patents/)** — 14 patents of Ukraine for inventions and utility models, 1998–2016
         - **[Conference proceedings](/conferences/)** — 14 volumes of the Odesa conferences (2010–2016), full texts on Zenodo
