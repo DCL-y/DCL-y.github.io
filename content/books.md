@@ -33,7 +33,7 @@ sections:
 
         ### Earlier books and collective monographs
 
-        Each title has a registered DOI and an open landing page.
+        Titles with a registered DOI have an open landing page.
 
         - ![Cover: Sports medicine: problems and prospects](/sports-medicine-problems-prospects-2017/cover.jpg) **Sports medicine: problems and prospects** — proceedings, editor-in-chief. Odesa: Yurydychna Literatura, 2017, 92 pp. [DOI: 10.35668/978-966-419-288-7](https://doi.org/10.35668/978-966-419-288-7) · [landing page](https://dcl-y.github.io/sports-medicine-problems-prospects-2017/)
         - ![Cover: Problems of health-improving physical culture and physical rehabilitation](/health-physical-culture-rehabilitation-2015/cover.jpg) **Problems of health-improving physical culture and physical rehabilitation** — collective monograph, co-editor with V. V. Klapchuk. Odesa: Bukaiev, 2015, 252 pp. [DOI: 10.35668/978-617-7215-18-8](https://doi.org/10.35668/978-617-7215-18-8) · [landing page](https://dcl-y.github.io/health-physical-culture-rehabilitation-2015/)
@@ -42,6 +42,7 @@ sections:
         - ![Cover: A comprehensive approach to the diagnosis of the cardiorespiratory system in athletes](/cardiorespiratory-diagnostics-athletes-2011/cover.jpg) **A comprehensive approach to the diagnosis of the cardiorespiratory system in athletes** — monograph, with L. A. Noskin, V. V. Pivovarov and M. Yu. Karganov. Odesa: Feniks, 2011. [DOI: 10.35668/978-966-438-350-6](https://doi.org/10.35668/978-966-438-350-6) · [landing page](https://dcl-y.github.io/cardiorespiratory-diagnostics-athletes-2011/)
         - ![Cover: Comprehensive assessment of the state of the human body during multi-day runs](/multiday-runs-2011/cover.jpg) **Comprehensive assessment of the state of the human body during multi-day runs** — monograph, with Yu. A. Perevoshchykov and S. A. Kartsovnyk. Odesa: Yurydychna Literatura, 2011, 208 pp. [DOI: 10.35668/978-966-419-107-1](https://doi.org/10.35668/978-966-419-107-1) · [landing page](https://dcl-y.github.io/multiday-runs-2011/)
         - ![Cover: Medical and pedagogical control in health-improving physical culture](/medical-pedagogical-control-2010/cover.jpg) **Medical and pedagogical control in health-improving physical culture** — manual. Odesa: Bukaiev, 2010, 206 pp. [DOI: 10.35668/978-966-2070-35-4](https://doi.org/10.35668/978-966-2070-35-4) · [landing page](https://dcl-y.github.io/medical-pedagogical-control-2010/)
+        - **Modern approaches to the assessment of cardiorespiratory interactions in athletes** (Современные подходы к оценке кардиореспираторных взаимодействий у спортсменов) — monograph, in Russian. Odesa: Astroprint, 2006, 232 pp. ISBN 966-318-607-0.
     design:
       columns: '1'
 ---
