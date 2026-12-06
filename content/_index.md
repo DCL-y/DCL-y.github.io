@@ -23,7 +23,7 @@ sections:
       name:
         size: md
       avatar:
-        size: medium
+        size: small
         shape: circle
   - block: markdown
     id: explore
