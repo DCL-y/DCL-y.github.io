@@ -54,6 +54,7 @@ sections:
         - **[Ukrainian journals](/ukrainian-journals/)** — articles indexed by the Vernadsky National Library of Ukraine, with full-text links
         - **[Books and manuals](/books/)** — monographs and teaching editions, each with a DOI and an open landing page
         - **[Patents](/patents/)** — 14 patents of Ukraine for inventions and utility models, 1998–2016
+        - **[Conference proceedings](/conferences/)** — 14 volumes of the Odesa conferences (2010–2016), full texts on Zenodo
         - **[Talks and posters](/talks/)** — conference presentations, with PDFs
         - **[CV](/experience/)** — positions, education, awards, editorial and expert activity
         - **[CPD](/cpd/)** — accredited courses, conferences and webinars (continuing professional development)
