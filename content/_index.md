@@ -25,6 +25,24 @@ sections:
       avatar:
         size: small
         shape: circle
+  - block: content-collection
+    id: recent
+    content:
+      title: 'Recent publications'
+      text: ''
+      count: 5
+      filters:
+        folders:
+          - publications
+      sort_by: Date
+      sort_ascending: false
+      archive:
+        enable: true
+        text: 'All publications'
+        link: /publications/
+    design:
+      view: citation
+      columns: '1'
   - block: markdown
     id: explore
     content:
