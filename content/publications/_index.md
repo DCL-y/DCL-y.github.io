@@ -11,3 +11,5 @@ banner:
   caption: ''
   image: ''
 ---
+
+See also: [Publications in Ukrainian journals](/ukrainian-journals/) — articles indexed by the Vernadsky National Library of Ukraine, with full-text links.
