@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="Inter, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">SACR: simultaneous recording of three signals and the indices derived from them</title>
+  <desc id="d">Spiroarteriocardiorhythmography records the ECG, beat-to-beat finger arterial pressure and respiratory flow at the same time. From these, heart rate and blood pressure variability, baroreflex sensitivity, central haemodynamics, breathing pattern and cardiorespiratory coupling are derived. Standard protocol: 2 min spontaneous breathing, 2 min paced breathing at 6 per minute (0.1 Hz), 2 min at 15 per minute (0.25 Hz).</desc>
+  <style>
+    .h{font-size:17px;font-weight:700;fill:#1e293b}
+    .s{font-size:13px;fill:#475569}
+    .b{font-size:15px;font-weight:600;fill:#1e293b}
+    .i{font-size:13px;fill:#334155}
+    .card{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.2}
+    .lane{fill:#f8fafc;stroke:#e2e8f0}
+  </style>
+  <rect width="960" height="540" fill="#ffffff"/>
+
+  <!-- Column headings -->
+  <text x="30" y="34" class="h">Recorded simultaneously</text>
+  <text x="560" y="34" class="h">Derived indices</text>
+
+  <!-- Signal lanes -->
+  <g>
+    <rect x="30" y="52" width="440" height="104" rx="10" class="lane"/>
+    <text x="46" y="76" class="b" fill="#dc2626">ECG</text>
+    <text x="46" y="94" class="s">R–R intervals, 1000 Hz</text>
+    <path d="M200 120 h22 l6 -6 l6 6 h10 l5 8 l7 -50 l7 58 l5 -16 h18 q8 -14 16 0 h44 l6 -6 l6 6 h10 l5 8 l7 -50 l7 58 l5 -16 h18 q8 -14 16 0 h30" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <rect x="30" y="170" width="440" height="104" rx="10" class="lane"/>
+    <text x="46" y="194" class="b" fill="#2563eb">Arterial pressure</text>
+    <text x="46" y="212" class="s">beat-to-beat, finger</text>
+    <text x="46" y="228" class="s">(volume-clamp)</text>
+    <path d="M200 252 c10 0 12 -40 22 -40 c10 0 12 14 20 16 c6 2 8 -6 14 -4 c10 4 14 28 30 28 c10 0 12 -40 22 -40 c10 0 12 14 20 16 c6 2 8 -6 14 -4 c10 4 14 28 30 28 c10 0 12 -40 22 -40 c10 0 12 14 20 16 c6 2 8 -6 14 -4 c8 3 12 22 20 26" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  </g>
+  <g>
+    <rect x="30" y="288" width="440" height="104" rx="10" class="lane"/>
+    <text x="46" y="312" class="b" fill="#059669">Respiration</text>
+    <text x="46" y="330" class="s">airflow and volume</text>
+    <path d="M200 340 c20 -38 40 -38 60 0 s40 38 60 0 s40 -38 60 0 s30 30 50 6" fill="none" stroke="#059669" stroke-width="2.2"/>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M482 222 h52" stroke="#64748b" stroke-width="2.5" fill="none"/>
+  <path d="M534 214 l12 8 l-12 8 z" fill="#64748b"/>
+
+  <!-- Derived index cards -->
+  <g>
+    <rect x="560" y="52" width="370" height="52" rx="8" class="card"/>
+    <text x="574" y="74" class="b">Heart rate variability</text>
+    <text x="574" y="93" class="i">HF, LF, VLF power, LF/HF</text>
+
+    <rect x="560" y="112" width="370" height="52" rx="8" class="card"/>
+    <text x="574" y="134" class="b">Blood pressure variability</text>
+    <text x="574" y="153" class="i">systolic and diastolic spectra</text>
+
+    <rect x="560" y="172" width="370" height="52" rx="8" class="card"/>
+    <text x="574" y="194" class="b">Baroreflex sensitivity</text>
+    <text x="574" y="213" class="i">spontaneous, in HF and LF bands</text>
+
+    <rect x="560" y="232" width="370" height="52" rx="8" class="card"/>
+    <text x="574" y="254" class="b">Central haemodynamics</text>
+    <text x="574" y="273" class="i">stroke volume, cardiac output, vascular resistance</text>
+
+    <rect x="560" y="292" width="370" height="52" rx="8" class="card"/>
+    <text x="574" y="314" class="b">Breathing pattern</text>
+    <text x="574" y="333" class="i">rate, tidal volume, minute ventilation</text>
+
+    <rect x="560" y="352" width="370" height="40" rx="8" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.2"/>
+    <text x="574" y="377" class="b" fill="#3730a3">Cardiorespiratory coupling</text>
+  </g>
+
+  <!-- Protocol timeline -->
+  <text x="30" y="438" class="h">Standard protocol — one continuous 6-min seated record</text>
+  <g>
+    <rect x="30" y="456" width="296" height="64" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="178" y="484" text-anchor="middle" class="b">Spontaneous breathing</text>
+    <text x="178" y="505" text-anchor="middle" class="s">2 min</text>
+
+    <rect x="332" y="456" width="296" height="64" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <text x="480" y="484" text-anchor="middle" class="b">Paced breathing 6/min</text>
+    <text x="480" y="505" text-anchor="middle" class="s">0.1 Hz · 2 min</text>
+
+    <rect x="634" y="456" width="296" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="782" y="484" text-anchor="middle" class="b">Paced breathing 15/min</text>
+    <text x="782" y="505" text-anchor="middle" class="s">0.25 Hz · 2 min</text>
+  </g>
+</svg>
