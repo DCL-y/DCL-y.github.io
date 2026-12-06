@@ -43,7 +43,7 @@ links:
   - icon: academicons/clarivate
     url: https://www.webofscience.com/wos/author/record/M-8661-2013
     label: Web of Science
-  - icon: user-circle
+  - icon: custom/loop
     url: https://loop.frontiersin.org/people/2051596/overview
     label: Frontiers Loop
   - icon: academicons/researchgate
