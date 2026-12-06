@@ -51,6 +51,7 @@ sections:
       text: |-
         - **[Research](/research/)** — methods and current lines of work
         - **[Publications](/publications/)** — complete list of journal articles, with DOIs
+        - **[Ukrainian journals](/ukrainian-journals/)** — articles indexed by the Vernadsky National Library of Ukraine, with full-text links
         - **[Books and manuals](/books/)** — monographs and teaching editions, each with a DOI and an open landing page
         - **[Talks and posters](/talks/)** — conference presentations, with PDFs
         - **[CV](/experience/)** — positions, education, awards, editorial and expert activity
