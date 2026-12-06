@@ -1,7 +1,7 @@
 ---
 title: 'Zenodo archive'
 description: 'Open-access copies of journal articles, conference abstracts and book chapters by Oleksandr P. Romanchuk deposited on Zenodo, with DOIs.'
-date: 2026-12-07
+date: 2026-12-06
 type: landing
 
 sections:
