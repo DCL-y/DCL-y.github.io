@@ -115,8 +115,8 @@ sections:
 
         Dissertation abstracts (avtoreferaty):
 
-        - **Санотипування: об'єктивна експертиза функціональної достатності організму в умовах спортивного удосконалення** — abstract of the DSc (Doctor of Medical Sciences) dissertation, 2007.
-        - **Експрес-оцінка адаптаційних зсувів у спортсменів, що займаються ациклічними видами спорту** — abstract of the PhD (Candidate of Medical Sciences) dissertation, specialty 14.01.24, 2000.
+        - **Санотипування: об'єктивна експертиза функціональної достатності організму в умовах спортивного удосконалення** — abstract of the DSc (Doctor of Medical Sciences) dissertation. Dnipropetrovsk, 2007.
+        - **Експрес-оцінка адаптаційних зсувів у спортсменів, що займаються ациклічними видами спорту** — abstract of the PhD (Candidate of Medical Sciences) dissertation, specialty 14.01.24. Dnipropetrovsk, 2000.
 
         [Search these records in the abstract database](https://irbis-nbuv.gov.ua/cgi-bin/irbis_nbuv/cgiirbis_64.exe?C21COM=S&I21DBN=REF&P21DBN=REF&S21FMT=fullwebr&S21CNR=100&S21ALL=%3C.%3EA%3D%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%87%D1%83%D0%BA%20%D0%9E%24%3C.%3E) · [Search all records in the NBUV catalogue](https://irbis-nbuv.gov.ua/cgi-bin/irbis_nbuv/cgiirbis_64.exe?C21COM=S&I21DBN=UJRN&P21DBN=UJRN&S21FMT=fullwebr&S21CNR=100&S21ALL=%3C.%3EA%3D%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%87%D1%83%D0%BA%20%D0%9E%24%3C.%3E)
     design:
