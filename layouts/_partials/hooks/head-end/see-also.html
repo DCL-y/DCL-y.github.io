@@ -1,0 +1,15 @@
+<style>.see-also-moved{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #e2e8f0}</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  if (location.pathname.replace(/\/+$/, '') !== '/publications') return;
+  var body = document.querySelector('.page-body');
+  if (!body) return;
+  var a = body.querySelector('article a[href="/ukrainian-journals/"]');
+  if (!a) return;
+  var p = a.closest('p');
+  var list = body.children[body.children.length - 1];
+  if (!p || !list || list.contains(p)) return;
+  p.classList.add('see-also-moved');
+  list.appendChild(p);
+});
+</script>
