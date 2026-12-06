@@ -16,6 +16,8 @@ sections:
         so allows cardiac, vascular and respiratory regulation to be assessed as one coupled
         system rather than as separate signals.
 
+        ![SACR: the three signals recorded at the same time, the indices derived from them, and the standard 6-min protocol of spontaneous and paced breathing](/images/sacr-scheme.svg)
+
         Current lines of research:
 
         - cardiorespiratory interaction in health and disease, and its reorganisation under load
