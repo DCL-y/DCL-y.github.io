@@ -1,0 +1,46 @@
+{{- if and (eq .Section "publications") (eq .Kind "page") -}}
+{{- $m := index site.Data.citemeta .RelPermalink -}}
+<meta name="citation_title" content="{{ .Title }}">
+{{- if $m }}
+{{- range $m.authors }}
+<meta name="citation_author" content="{{ . }}">
+{{- end }}
+{{- else }}
+{{- range .Params.authors }}
+<meta name="citation_author" content="{{ . }}">
+{{- end }}
+{{- end }}
+{{- with .Date }}
+<meta name="citation_publication_date" content="{{ .Format "2006/01/02" }}">
+{{- end }}
+{{- $types := .Params.publication_types | default slice -}}
+{{- $j := "" -}}
+{{- if $m }}{{ $j = $m.journal }}{{ else }}{{ $j = replace (.Params.publication | default "") "*" "" }}{{ end -}}
+{{- with $j }}
+{{- if in $types "chapter" }}
+<meta name="citation_inbook_title" content="{{ . }}">
+{{- else }}
+<meta name="citation_journal_title" content="{{ . }}">
+{{- end }}
+{{- end }}
+{{- with $m }}
+{{- with .volume }}
+<meta name="citation_volume" content="{{ . }}">
+{{- end }}
+{{- with .issue }}
+<meta name="citation_issue" content="{{ . }}">
+{{- end }}
+{{- with .firstpage }}
+<meta name="citation_firstpage" content="{{ . }}">
+{{- end }}
+{{- with .lastpage }}
+<meta name="citation_lastpage" content="{{ . }}">
+{{- end }}
+{{- end }}
+{{- with .Params.doi }}
+<meta name="citation_doi" content="{{ . }}">
+{{- end }}
+{{- with .Params.abstract }}
+<meta name="citation_abstract" content="{{ . | plainify }}">
+{{- end }}
+{{- end -}}
