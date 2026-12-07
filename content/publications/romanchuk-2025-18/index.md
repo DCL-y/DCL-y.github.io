@@ -9,6 +9,9 @@ publication_types:
 - article-journal
 publication: '*Frontiers in Sports and Active Living*'
 doi: 10.3389/fspor.2024.1451643
+links:
+- name: 'WoS: 001406292700001'
+  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001406292700001
 abstract: Our goal was to determine the differences in changes in cardiovascular and
   cardiorespiratory interaction indicators during a respiratory maneuver with a change
   in breathing rate in athletes with different types of heart rate regulation. The
