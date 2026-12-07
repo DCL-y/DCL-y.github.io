@@ -11,12 +11,6 @@ main:
   - name: Publications
     url: /publications/
     weight: 30
-  - name: Books
-    url: /books/
-    weight: 40
-  - name: Talks
-    url: /talks/
-    weight: 50
   - name: CV
     url: /experience/
     weight: 60
