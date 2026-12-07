@@ -23,7 +23,7 @@ sections:
       text: |-
         [Publications](/publications/) › Journal articles
 
-        Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Cite** button gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
+        Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
         [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (82)
 
