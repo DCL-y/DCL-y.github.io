@@ -39,7 +39,7 @@ sections:
       archive:
         enable: true
         text: 'All publications'
-        link: /publications/
+        link: /publications/articles/
     design:
       view: citation
       columns: '1'
@@ -50,13 +50,13 @@ sections:
       subtitle: ''
       text: |-
         - **[Research](/research/)** — methods and current lines of work
-        - **[Publications](/publications/)** — complete list of journal articles, with DOIs
-        - **[Ukrainian journals](/ukrainian-journals/)** — articles indexed by the Vernadsky National Library of Ukraine, with full-text links
-        - **[Zenodo archive](/zenodo/)** — open-access copies of articles and conference papers deposited on Zenodo
-        - **[Books and manuals](/books/)** — monographs and teaching editions, each with a DOI and an open landing page
-        - **[Patents](/patents/)** — 14 patents of Ukraine for inventions and utility models, 1998–2016
-        - **[Conference proceedings](/conferences/)** — 14 volumes of the Odesa conferences (2010–2016), full texts on Zenodo
-        - **[Talks and posters](/talks/)** — conference presentations, with PDFs
+        - **[Publications](/publications/)** — all publications, grouped by type:
+          [journal articles](/publications/articles/) (Scopus, Web of Science, NBUV, other) ·
+          [monographs and chapters](/publications/monographs/) ·
+          [teaching editions](/publications/teaching/) ·
+          [patents](/patents/) ·
+          [conference proceedings](/conferences/) ·
+          [presentations](/talks/)
         - **[CV](/experience/)** — positions, education, awards, editorial and expert activity
         - **[CPD](/cpd/)** — accredited courses, conferences and webinars (continuing professional development)
     design:

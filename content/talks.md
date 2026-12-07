@@ -1,5 +1,5 @@
 ---
-title: 'Talks and Posters'
+title: 'Presentations'
 description: 'Conference posters and talks in sports medicine and cardiorespiratory physiology, with downloadable PDFs and institutional repository links.'
 date: 2026-11-25
 type: landing
@@ -8,7 +8,7 @@ sections:
   - block: markdown
     id: talks
     content:
-      title: 'Talks and Posters'
+      title: 'Presentations'
       subtitle: ''
       text: |-
         - ![Poster: Sex differences of cardiorespiratory variability in athletes](/uploads/posters/Poster_EFSMA_Romanchuk.jpg) **Sex differences of cardiorespiratory variability in athletes** — poster. 13th EFSMA Congress of Sports Medicine "Sharing Knowledge Beyond Information", Bucharest, Romania, 25–27 September 2025. [PDF](/uploads/posters/Poster_EFSMA_Romanchuk.pdf) · [eVNUIR](https://evnuir.vnu.edu.ua/handle/123456789/31505)
