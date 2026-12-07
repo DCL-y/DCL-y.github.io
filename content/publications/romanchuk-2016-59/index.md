@@ -10,6 +10,9 @@ publication_types:
 - article-journal
 publication: '*Zaporozhye Medical Journal*'
 doi: 10.14739/2310-1210.2016.3.76922
+links:
+- name: 'WoS: 000389776000005'
+  url: https://www.webofscience.com/wos/woscc/full-record/WOS:000389776000005
 abstract: 'The Aim of the work is to determine the changes in baroreflex sensitivity
   of highly qualified athletes in the recovery period after the training load. Materials
   and methods. In order to determine the baroreflex sensitivity we have used the spiroarteriocardiorythmography
