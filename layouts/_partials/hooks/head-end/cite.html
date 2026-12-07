@@ -3,7 +3,7 @@
 .cite-btn:hover{background:#e0e7ff}
 .cite-box{margin:.4rem 0 .6rem;padding:.6rem .8rem;border:1px solid #e2e8f0;border-radius:6px;background:#f8fafc;font-size:.85rem;line-height:1.45;clear:both}
 .cite-box .row{margin:.25rem 0}
-.cite-box b{display:inline-block;min-width:5.5rem;color:#334155}
+.cite-box b{display:inline-block;min-width:7.5rem;color:#334155}
 .cite-box button{margin-left:.4rem;font-size:.72rem;padding:0 .4rem;border:1px solid #cbd5e1;border-radius:4px;background:#fff;cursor:pointer}
 .dark .cite-box{background:#1e293b;border-color:#334155}
 .dark .cite-box b{color:#cbd5e1}
@@ -106,33 +106,59 @@
     var t = document.createElement('div'); t.innerHTML = html;
     navigator.clipboard.writeText(t.textContent).then(function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1500); });
   }
-  function attach(host, src, before) {
-    var b = document.createElement('span'); b.className = 'cite-btn'; b.textContent = 'Vancouver · APA'; b.setAttribute('role', 'button'); b.tabIndex = 0;
-    var box = null;
-    b.addEventListener('click', function () {
-      if (box) { box.remove(); box = null; return; }
-      box = document.createElement('div'); box.className = 'cite-box'; box.textContent = 'Loading…';
-      host.appendChild(box);
-      load(src).then(function (m) {
-        var c = fmt(m);
-        box.innerHTML = '<div class="row"><b>Vancouver</b><span class="v"></span><button type="button">Copy</button></div><div class="row"><b>APA 7</b><span class="a"></span><button type="button">Copy</button></div>';
-        box.querySelector('.v').innerHTML = ' ' + c.v; box.querySelector('.a').innerHTML = ' ' + c.a;
-        var bs = box.querySelectorAll('button');
-        bs[0].onclick = function () { copy(c.v, bs[0]); }; bs[1].onclick = function () { copy(c.a, bs[1]); };
-      }).catch(function () { box.textContent = 'Citation could not be loaded.'; });
+  function box3(host, c) {
+    var box = document.createElement('div'); box.className = 'cite-box';
+    var rows = [['Vancouver', c.v], ['APA 7', c.a], ['ДСТУ 8302:2015', c.d]];
+    rows.forEach(function (r) {
+      if (!r[1]) return;
+      var d = document.createElement('div'); d.className = 'row';
+      d.innerHTML = '<b></b><span></span><button type="button">Copy</button>';
+      d.querySelector('b').textContent = r[0]; d.querySelector('span').innerHTML = ' ' + r[1];
+      var bt = d.querySelector('button'); bt.onclick = function () { copy(r[1], bt); };
+      box.appendChild(d);
     });
+    host.appendChild(box); return box;
+  }
+  function button(host, before, onclick) {
+    var b = document.createElement('span'); b.className = 'cite-btn'; b.textContent = 'Vancouver · APA · ДСТУ'; b.setAttribute('role', 'button'); b.tabIndex = 0;
+    b.title = 'Vancouver · APA 7 · ДСТУ 8302:2015';
+    b.addEventListener('click', onclick);
+    b.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') onclick(); });
     if (before) before.parentNode.insertBefore(b, before.nextSibling); else host.appendChild(b);
   }
-  document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('.pub-list-item button[data-filename$="cite.bib"]').forEach(function (btn) {
-      attach(btn.closest('.pub-list-item'), { bib: btn.getAttribute('data-filename') }, btn);
+  function attachStatic(host, c, before) {
+    var box = null;
+    button(host, before, function () { if (box) { box.remove(); box = null; return; } box = box3(host, c); });
+  }
+  function attach(host, src, before) {
+    var box = null;
+    button(host, before, function () {
+      if (box) { box.remove(); box = null; return; }
+      box = document.createElement('div'); box.className = 'cite-box'; box.textContent = 'Loading…'; host.appendChild(box);
+      load(src).then(function (m) { var c = fmt(m), nb = box3(host, { v: c.v, a: c.a, d: '' }); box.replaceWith(nb); box = nb; })
+        .catch(function () { box.textContent = 'Citation could not be loaded.'; });
     });
-    document.querySelectorAll('.page-body li').forEach(function (li) {
-      if (li.closest('nav, header, footer, .pub-list-item')) return;
-      var a = [].slice.call(li.querySelectorAll(':scope > a[href*="doi.org/10."], :scope > p > a[href*="doi.org/10."]'))[0];
-      if (!a) return;
-      var doi = decodeURIComponent(a.getAttribute('href').replace(/^.*doi\.org\//, ''));
-      attach(li, { doi: doi }, null);
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    var cks = document.querySelectorAll('.page-body span.ck[data-k]');
+    var bibs = document.querySelectorAll('.pub-list-item button[data-filename$="cite.bib"]');
+    var slug = (location.pathname.match(/\/publications\/(romanchuk-[^\/]+)\/?$/) || [])[1];
+    var need = cks.length || bibs.length || slug;
+    var data = need ? fetch('/data/cite.json').then(function (r) { return r.json(); }).catch(function () { return {}; }) : Promise.resolve({});
+    data.then(function (D) {
+      cks.forEach(function (sp) { var c = D[sp.getAttribute('data-k')]; if (c) attachStatic(sp.closest('li'), c, null); });
+      bibs.forEach(function (btn) {
+        var item = btn.closest('.pub-list-item'), k = (btn.getAttribute('data-filename').match(/(romanchuk-[^\/]+)\/cite\.bib$/) || [])[1], c = k && D[k];
+        if (c) attachStatic(item, c, btn); else attach(item, { bib: btn.getAttribute('data-filename') }, btn);
+      });
+      var single = slug && document.querySelector('button.js-cite-clipboard[data-filename$="' + slug + '/cite.bib"]');
+      if (single && !single.closest('.pub-list-item') && D[slug]) attachStatic(single.parentElement, D[slug], single);
+      document.querySelectorAll('.page-body li').forEach(function (li) {
+        if (li.closest('nav, header, footer, .pub-list-item') || li.querySelector('span.ck')) return;
+        var a = [].slice.call(li.querySelectorAll(':scope > a[href*="doi.org/10."], :scope > p > a[href*="doi.org/10."]'))[0];
+        if (!a) return;
+        attach(li, { doi: decodeURIComponent(a.getAttribute('href').replace(/^.*doi\.org\//, '')) }, null);
+      });
     });
   });
 })();
