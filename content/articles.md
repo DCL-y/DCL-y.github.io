@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV) and the open-access copy on Zenodo, where available. The **Vancouver · APA** buttons copy a ready reference.
 
-        [Scopus](#scopus) (45) · [Web of Science](#wos) (16) · [NBUV](#nbuv) (23) · [Other journals and Zenodo](#other) (82)
+        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (82)
 
         ### Indexed in Scopus {#scopus}
 
@@ -113,6 +113,10 @@ sections:
 
         Web of Science Core Collection (Emerging Sources Citation Index), not indexed in Scopus.
 
+        **2019**
+
+        - **[Reactivity of cardiorespiratory system in bronchial asthma patients according to the tests with respiratory maneuvers performance](/publications/romanchuk-2019-45/)** — O. P. Romanchuk, V. I. Velychko, Ya. I. Bazhora. *Zaporozhye Medical Journal*. 2019;21(4):449–457. [DOI: 10.14739/2310-1210.2019.4.173191](https://doi.org/10.14739/2310-1210.2019.4.173191) · [NBUV](https://nbuv.gov.ua/UJRN/Zmzh_2019_21_4_7)
+
         **2016**
 
         - **[Sensitivity of arterial baroreflex in the terms of body recovery after training load](/publications/romanchuk-2016-59/)** — О. V. Guzii, A. P. Romanchuk. *Zaporozhye Medical Journal*. 2016(3):24–29. [DOI: 10.14739/2310-1210.2016.3.76922](https://doi.org/10.14739/2310-1210.2016.3.76922) · [NBUV](https://nbuv.gov.ua/UJRN/Zmzh_2016_3_7)
@@ -158,10 +162,6 @@ sections:
         - **[Peculiarities of Changes in Respiratory Variability under the Influence of Training Load in Athletes with Cardiovascular Overstrain by Sympathetic Type](/publications/romanchuk-2020-40/)** — O. P. Romanchuk, O. V. Guzii. *International Journal of Education and Science*. 2020;3(2). [DOI: 10.26697/ijes.2020.2.38](https://doi.org/10.26697/ijes.2020.2.38) · [NBUV](https://nbuv.gov.ua/UJRN/intjeds_2020_3_2_40)
         - **[Sensorimotor Criteria for the Formation of the Autonomic Overstrain of the Athletes’ Cardiovascular System](/publications/romanchuk-2020-41/)** — O. P. Romanchuk, O. V. Guzii. *International Journal of Science Annals*. 2020;3(1):46–53. [DOI: 10.26697/ijsa.2020.1.6](https://doi.org/10.26697/ijsa.2020.1.6) · [NBUV](https://nbuv.gov.ua/UJRN/intjscann_2020_3_1_8) · [Zenodo: 10.5281/zenodo.3937703](https://doi.org/10.5281/zenodo.3937703)
         - **[Sensorimotor Indicators as Criteria of the Intense Physical Loads Influence on the Athlete’s Body](/publications/romanchuk-2020-42/)** — O. V. Guzii, A. P. Romanchuk, A. V. Мahlovanyy. *Ukraïnsʹkij žurnal medicini, bìologìï ta sportu*. 2020;5(3):351–358. [DOI: 10.26693/jmbs05.03.351](https://doi.org/10.26693/jmbs05.03.351) · [NBUV](https://nbuv.gov.ua/UJRN/ujmbs_2020_5_3_49)
-
-        **2019**
-
-        - **[Reactivity of cardiorespiratory system in bronchial asthma patients according to the tests with respiratory maneuvers performance](/publications/romanchuk-2019-45/)** — O. P. Romanchuk, V. I. Velychko, Ya. I. Bazhora. *Zaporozhye Medical Journal*. 2019;21(4):449–457. [DOI: 10.14739/2310-1210.2019.4.173191](https://doi.org/10.14739/2310-1210.2019.4.173191) · [NBUV](https://nbuv.gov.ua/UJRN/Zmzh_2019_21_4_7)
 
         **2018**
 
