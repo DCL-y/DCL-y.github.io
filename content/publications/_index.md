@@ -12,11 +12,11 @@ sections:
       title: 'Publications'
       subtitle: ''
       text: |-
-        1. **[Journal articles](/publications/articles/)** — 220 articles, each listed once:
+        1. **[Journal articles](/publications/articles/)** — 219 articles, each listed once:
            [indexed in Scopus](/publications/articles/#scopus) (45) ·
            [in Web of Science](/publications/articles/#wos) (17) ·
            [in the Vernadsky National Library of Ukraine](/publications/articles/#nbuv) (22) ·
-           [other journals and Zenodo](/publications/articles/#other) (136)
+           [other journals and Zenodo](/publications/articles/#other) (135)
         2. **[Monographs and book chapters](/publications/monographs/)** — monographs, collective monographs, chapters and dissertations
         3. **[Teaching editions](/publications/teaching/)** — textbooks, teaching manuals and methodological recommendations
         4. **[Patents](/patents/)** — 14 patents of Ukraine for inventions and utility models, 1998–2016
