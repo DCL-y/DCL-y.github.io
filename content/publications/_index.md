@@ -14,8 +14,8 @@ sections:
       text: |-
         1. **[Journal articles](/publications/articles/)** — 166 articles, each listed once:
            [indexed in Scopus](/publications/articles/#scopus) (45) ·
-           [in Web of Science](/publications/articles/#wos) (16) ·
-           [in the Vernadsky National Library of Ukraine](/publications/articles/#nbuv) (23) ·
+           [in Web of Science](/publications/articles/#wos) (17) ·
+           [in the Vernadsky National Library of Ukraine](/publications/articles/#nbuv) (22) ·
            [other journals and Zenodo](/publications/articles/#other) (82)
         2. **[Monographs and book chapters](/publications/monographs/)** — monographs, collective monographs, chapters and dissertations
         3. **[Teaching editions](/publications/teaching/)** — textbooks, teaching manuals and methodological recommendations
