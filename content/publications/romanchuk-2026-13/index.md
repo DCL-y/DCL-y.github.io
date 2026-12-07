@@ -16,6 +16,9 @@ publication_types:
 - article-journal
 publication: '*Frontiers in Network Physiology*'
 doi: 10.3389/fnetp.2026.1889331
+links:
+- name: 'WoS: 001879437900001'
+  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001879437900001
 abstract: Hypoxic-ischemic encephalopathy (HIE) remains a critical challenge in neonatal
   intensive care, requiring precise bedside monitoring to mitigate long-term neurological
   morbidity. While individual assessment of cerebral and cardiovascular activity is
