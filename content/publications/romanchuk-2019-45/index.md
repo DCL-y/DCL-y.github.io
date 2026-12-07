@@ -11,6 +11,9 @@ publication_types:
 - article-journal
 publication: '*Zaporozhye Medical Journal*'
 doi: 10.14739/2310-1210.2019.4.173191
+links:
+- name: 'WoS: 000482228300005'
+  url: https://www.webofscience.com/wos/woscc/full-record/WOS:000482228300005
 abstract: 'Today asthma is defined as allergic inflammation of the respiratory tract,
   which is associated with hyperreactivity of the bronchi to various stimuli. The
   basis of asthma clinical picture forms broncho-obstructive syndrome, which is polymorphic
