@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
-        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (135)
+        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (145)
 
         ### Indexed in Scopus {#scopus}
 
@@ -207,6 +207,8 @@ sections:
         - **[Sarcopenia: Molecular pathways and potential benefits of exercise training](/publications/romanchuk-2021-39/)** — Zargani M., Aghaei F., Arabzadeh E., Feizolahi F., Romanchuk O. P. *Journal of Exercise and Organ Cross Talk*. 2021;1(3). [DOI: 10.22034/jeoct.2021.320432.1025](https://doi.org/10.22034/jeoct.2021.320432.1025) <span class="ck" data-k="romanchuk-2021-39"></span>
         - **К вопросу индивидуализации оценки состояния организма спортсменов** [On the individualisation of the assessment of athletes' body state] — Романчук А. П., Будзин В. Р., Гузий О. В., Рибчич И. Е., Руденко Р. Е. *Journal of Physical Rehabilitation and Sports Medicine*. 2021;3. [Zenodo: 10.5281/zenodo.5552635](https://doi.org/10.5281/zenodo.5552635) <span class="ck" data-k="z5552635"></span>
         - **Сравнительная характеристика сенсомоторной функции спортсменов, имеющих оптимальный тип регуляции сердечного ритма** [Comparative characteristics of the sensorimotor function of athletes with the optimal type of heart rate regulation] — Романчук А. П., Гузий О. В., Будзин В. Р. и др. *Journal of Physical Rehabilitation and Sports Medicine*. 2021;3. [Zenodo: 10.5281/zenodo.5550463](https://doi.org/10.5281/zenodo.5550463) <span class="ck" data-k="z5550463"></span>
+        - **Особливості змін м’язового тонусу дітей з аутизмом в курсі дельфінотерапії** [Features of changes in muscle tone of children with autism during a course of dolphin therapy] — Романчук О. П., Запжал О. В. *Сучасні тенденції, спрямовані на збереження здоров’я людини : зб. наук. праць*. 2021;(2):140–142. <span class="ck" data-k="S573"></span>
+        - **Асоціації гіпертонусу м’язів із параметрами діяльності серцево-судинної системи в дітей з неврологічною патологією** [Associations of muscle hypertonia with cardiovascular parameters in children with neurological pathology] — Романчук О. П., Запжал О. В. *Наукові записки Міжнародного гуманітарного університету*. 2021;34:116–120. <span class="ck" data-k="S574"></span>
 
         **2020**
 
@@ -219,6 +221,7 @@ sections:
         - **Features of the regulatory support of the cardiopulmonary system of patients with persistent bronchial asthma and obesity** — Bazhora Ya. I., Romanchuk O. P. *East European Scientific Journal (Wschodnioeuropejskie Czasopismo Naukowe)*. 2019;2(42):76–81. [Zenodo: 10.5281/zenodo.2758260](https://doi.org/10.5281/zenodo.2758260) <span class="ck" data-k="z2758260"></span>
         - **Lisinopril monotherapy and sensitivity of the baroreflex in patients with hypertension** — Romanchuk O. P., Shtanko V. A., Bekalo I. S. *IOSR Journal of Dental and Medical Sciences*. 2019;18(1):74–79. [DOI: 10.9790/0853-1801127479](https://doi.org/10.9790/0853-1801127479) <span class="ck" data-k="L218"></span>
         - **Вплив тренувального навантаження на організм спортсменів** [Effect of training load on the athlete’s body] — Гузій О. В., Романчук О. П., Магльований А. В., Трач В. М. *Науковий часопис Національного педагогічного університету імені М. П. Драгоманова. Серія 15. Науково-педагогічні проблеми фізичної культури (фізична культура і спорт)*. 2019;(4(112)):17–23. <span class="ck" data-k="L222"></span>
+        - **Критерії низького функціонального стану організму практично здорових осіб молодого віку** [Criteria of a low functional state of the body in practically healthy young persons] — Романчук О. П., Гузій О. В., Магльований А. В. *Науково-методичні основи використання інформаційних технологій в галузі фізичної культури і спорту : зб. наук. праць*. 2019;(3):31–34. <span class="ck" data-k="S551"></span>
 
         **2018**
 
@@ -268,6 +271,7 @@ sections:
         - **Pattern of spontaneous breathing and development of physical qualities of elementary school pupils** — Podgorna V. V., Romanchuk O. P. *Journal of Health Sciences*. 2013;3(5):7–14. [Zenodo: 10.5281/zenodo.16142](https://doi.org/10.5281/zenodo.16142) <span class="ck" data-k="z16142"></span>
         - **К вопросу комплексной экспресс-оценки функции кардиореспираторной системы спортсменов** [On comprehensive express assessment of the cardiorespiratory system in athletes] — Романчук А. П. *Вопросы функциональной подготовки в спорте высших достижений : сб. статей (Омск, 11–12 апр. 2013 г.)*. 2013:100–112. <span class="ck" data-k="L141"></span>
         - **К вопросу определения сенсомоторных особенностей в различных видах спорта** [On the determination of sensorimotor features in different sports] — Романчук А. П., Пивоваров В. В., Зайцев Г. К. *Научные труды НИИ физической культуры и спорта Республики Беларусь*. 2013:242–249. <span class="ck" data-k="L157"></span>
+        - **Показатели ритмокардиографии как критерии нарушений мышечного тонуса детей с неврологическими заболеваниями** [Rhythmocardiography indices as criteria of muscle tone disorders in children with neurological diseases] — Романчук А. П., Глущенко М. Н. *Актуальные проблемы физической культуры и спорта : сб. науч. статей*. 2013;(4):88–91. <span class="ck" data-k="S428"></span>
 
         **2012**
 
@@ -299,6 +303,7 @@ sections:
         - **Estimation of spiroarteriocardiorhythmographic signs of primary arterial hypertension clinical course severity** — Shtanko V. A., Bekalo I. S., Romanchuk O. P. *Odessa Medical Journal*. 2010;(2):68–72. [Zenodo: 10.5281/zenodo.17227](https://doi.org/10.5281/zenodo.17227) <span class="ck" data-k="z17227"></span>
         - **Активность и тонус вегетативной нервной системы у девочек препубертатного возраста, занимающихся физической культурой и спортом** [Activity and tone of the autonomic nervous system in prepubertal girls engaged in physical culture and sport] — Романчук А. П., Тодорова В. Г., Гречко О. Д. *Научные труды НИИ физической культуры и спорта Республики Беларусь*. 2010;(9):236–238. <span class="ck" data-k="L87"></span>
         - **До питання визначення механізмів гіпертензивних реакцій на дозоване фізичне навантаження** [On the mechanisms of hypertensive responses to dosed physical load] — Романчук О. П. *Теорія і практика фізичного виховання*. 2010;1(1–2):447–455. <span class="ck" data-k="L100"></span>
+        - **Толерантність до фізичних навантажень та гіпоксична стійкість організму** [Tolerance to physical loads and hypoxic resistance of the body] — Романчук О. П., Перевощиков Ю. О., Подгорна В. В. *Актуальные проблемы профессионально-прикладной физической подготовки*. 2010;(1):60–63. <span class="ck" data-k="S256"></span>
 
         **2009**
 
@@ -363,6 +368,8 @@ sections:
         - **Дифференциация патологии сосудистой системы в условиях санаторно-курортной реабилитации** [Differentiation of vascular pathology in sanatorium-resort rehabilitation] — Носкин Л. А., Паненко А. В., Романчук А. П., Пивоваров В. В., Чугунова Н. А., Агекян Л. М. *Вестник восстановительной медицины*. 2004;(3(9)):41–45. [Zenodo: 10.5281/zenodo.18324](https://doi.org/10.5281/zenodo.18324) <span class="ck" data-k="uj85"></span>
         - **Полісистемний саногенетичний моніторинг у клініці хронічних запальних захворювань репродуктивної системи у жінок (повідомлення 1)** [Polysystemic sanogenetic monitoring in chronic inflammatory diseases of the female reproductive system (report 1)] — Товштейн Л. А., Князєв С. В., Романчук О. П. *Одеський медичний журнал*. 2004;(2):80–84. <span class="ck" data-k="L33"></span>
         - **Деякі особливості стану процесів адаптації у постраждалих внаслідок аварії на ЧАЕС з поєднаною патологією органів травлення** [Some features of adaptation processes in Chernobyl accident victims with combined digestive tract pathology] — Беліченко Т. О., Паненко А. В., Фостері В. Г., Романчук О. П., Ніколаєва Т. Н. *Медична реабілітація, курортологія, фізіотерапія*. 2004;(2):50–51. <span class="ck" data-k="L36"></span>
+        - **Організаційні форми фізичного оздоровлення на курорті** [Organisational forms of physical health improvement at a resort] — Романчук О. П., Джуринський П. Б., Тхоржевська Т. Ю., Ковбасюк С. А. *Актуальні проблеми екологічної освіти і виховання : зб. наук. праць*. 2004:17–19. <span class="ck" data-k="S104"></span>
+        - **Можливості полісистемного моніторингу як методу оптимізації ад’ювантної терапії у клініці післяпологових гнійно-септичних ускладнень** [Possibilities of polysystemic monitoring as a method of optimising adjuvant therapy in the clinic of postpartum purulent-septic complications] — Романчук О. П., Товштейн Л. А. *Збірник наукових праць Асоціації акушерів-гінекологів України*. 2004:684–687. <span class="ck" data-k="S105"></span>
 
         **2003**
 
@@ -398,6 +405,9 @@ sections:
         - **Уровень молекул средней массы как критерий возможности выполнения экстремальной физической нагрузки** [The level of middle-mass molecules as a criterion of the ability to perform extreme physical load] — Перевощиков Ю. А., Романчук А. П. *Физическое воспитание студентов творческих специальностей*. 2000;(4):44–47. <span class="ck" data-k="L6"></span>
         - **Динаміка змін стану гомеостазу організму спортсменів учасників 12-добового пробігу** [Dynamics of homeostasis changes in athletes taking part in a 12-day run] — Перевощиков Ю. О., Романчук О. П. *Педагогіка, психологія та медико-біологічні проблеми фізичного виховання і спорту*. 2000;(19):28–31. <span class="ck" data-k="L7"></span>
         - **Динамика биохимических изменений у спортсменов в условиях многосуточного пробега** [Dynamics of biochemical changes in athletes during a multi-day run] — Перевощиков Ю. А., Романчук А. П. *Вестник проблем биологии и медицины*. 2000;(5–6):24–29. <span class="ck" data-k="L12"></span>
+        - **Показатели белкового обмена в динамике экстремальной физической нагрузки** [Indices of protein metabolism in the dynamics of extreme physical load] — Романчук А. П., Перевощиков Ю. А. *Молодь третього тисячоліття: гуманітарні проблеми та шляхи їх розв’язання : зб. наук. праць*. 2000:399–402. <span class="ck" data-k="S32"></span>
+        - **Сравнительная характеристика показателей физического состояния спортсменов-марафонцев и участников 6-суточного пробега** [Comparative characteristics of the physical state of marathon runners and participants of a 6-day run] — Романчук А. П., Перевощиков Ю. А. *Молодь третього тисячоліття: гуманітарні проблеми та шляхи їх розв’язання : зб. наук. праць*. 2000:412–414. <span class="ck" data-k="S33"></span>
+        - **Результаты исследования взаимосвязи физической подготовленности и сенсомоторной функции ЦНС** [Results of a study of the relationship between physical fitness and sensorimotor function of the central nervous system] — Романчук А. П., Соколовский В. С., Романова Н. А. *Молодь третього тисячоліття: гуманітарні проблеми та шляхи їх розв’язання : зб. наук. праць*. 2000:505–509. <span class="ck" data-k="S34"></span>
 
         **1999**
 
