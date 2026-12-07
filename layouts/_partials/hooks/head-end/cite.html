@@ -18,7 +18,7 @@
     }).reduce(function (a, b) { return a.concat(b); }, []).map(function (c) { return c.toUpperCase(); });
   }
   function splitName(n) {
-    n = (n || '').replace(/\s+/g, ' ').trim();
+    n = (n || '').replace(/\s+/g, ' ').replace(/[,;\s]+$/, '').trim();
     if (n.indexOf(',') > -1) { var i = n.indexOf(','); return { family: n.slice(0, i).trim(), given: n.slice(i + 1).trim() }; }
     var parts = n.split(' ');
     if (parts.length > 1 && /^[A-ZА-ЯІЇЄҐ]\.?/.test(parts[parts.length - 1]) && parts[parts.length - 1].length <= 5) return { family: parts[0], given: parts.slice(1).join(' ') };
@@ -47,7 +47,10 @@
     var A = m.authors || [], title = sentence(clean(m.title)), y = m.year || 'n.d.', doi = m.doi;
     var pages = (m.pages || '').replace(/--?/g, '–');
     var v, a;
-    if (m.container) {
+    if (m.container && m.conf) {
+      v = vAuth(A) + '. ' + title + '. In: ' + clean(m.container) + '; ' + y + (pages ? '. p. ' + pages : '') + '.';
+      a = aAuth(A) + ' (' + y + '). ' + title + '. In <i>' + clean(m.container) + '</i>' + (pages ? ' (pp. ' + pages + ')' : '') + '.';
+    } else if (m.container) {
       var vi = (m.volume || '') + (m.issue ? '(' + m.issue + ')' : '');
       v = vAuth(A) + '. ' + title + '. ' + clean(m.container) + '. ' + y + (vi ? ';' + vi : '') + (pages ? ':' + pages : '') + '.';
       a = aAuth(A) + ' (' + y + '). ' + title + '. <i>' + clean(m.container) + (m.volume ? ', ' + m.volume : '') + '</i>' + (m.issue ? '(' + m.issue + ')' : '') + (pages ? ', ' + pages : '') + '.';
@@ -80,13 +83,17 @@
   }
   function zen(r) {
     var m = r.metadata || {}, jn = m.journal || {}, vol = jn.volume || '', y = jn.year;
-    var ym = (vol + ' ' + (jn.issue || '')).match(/\b(19[89]\d|20[0-3]\d)\b/);
-    if (!y && ym) { y = ym[1]; vol = vol.replace(ym[1], '').replace(/^[\s,;()]+|[\s,;()]+$/g, ''); }
+    var iss = jn.issue || '';
+    var ym = (vol + ' ' + iss).match(/\b(19[89]\d|20[0-3]\d)\b/);
+    if (!y && ym) y = ym[1];
+    if (ym) { vol = vol.replace(ym[1], ''); iss = iss.replace(ym[1], ''); }
+    vol = vol.replace(/[();]/g, ' ').replace(/^[\s,]+|[\s,]+$/g, '').replace(/\s+/g, ' ');
+    iss = iss.replace(/[();]/g, ' ').replace(/^[\s,]+|[\s,]+$/g, '').replace(/\s+/g, ' ');
     if (!y) y = (m.publication_date || '').slice(0, 4);
     var cont = jn.title || (m.meeting && m.meeting.title ? m.meeting.title : '');
     return {
       authors: (m.creators || []).map(function (c) { return splitName(c.name); }), title: m.title, container: cont,
-      year: y, volume: vol, issue: jn.issue, pages: jn.pages, doi: r.doi, publisher: m.imprint && m.imprint.publisher, place: m.imprint && m.imprint.place
+      conf: !jn.title && !!cont, year: y, volume: vol, issue: iss, pages: jn.pages, doi: r.doi, publisher: m.imprint && m.imprint.publisher, place: m.imprint && m.imprint.place
     };
   }
   function load(src) {
