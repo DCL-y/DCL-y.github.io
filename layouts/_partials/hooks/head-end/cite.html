@@ -57,7 +57,7 @@
       a = aAuth(A) + ' (' + y + '). ' + title + '. <i>' + clean(m.container) + (m.volume ? ', ' + m.volume : '') + '</i>' + (m.issue ? '(' + m.issue + ')' : '') + (pages ? ', ' + pages : '') + '.';
     } else {
       var pub = clean(m.publisher), pl = clean(m.place);
-      v = vAuth(A) + (m.eds ? ', editors' : '') + '. ' + title + '. ' + (pl ? pl + ': ' : '') + (pub ? pub + '; ' : '') + y + '.';
+      v = vAuth(A) + (m.eds ? (A.length > 1 ? ', editors' : ', editor') : '') + '. ' + title + '. ' + (pl ? pl + ': ' : '') + (pub ? pub + '; ' : '') + y + '.';
       a = aAuth(A) + (m.eds ? (A.length > 1 ? ' (Eds.).' : ' (Ed.).') : '') + ' (' + y + '). <i>' + title + '</i>.' + (pub ? ' ' + pub + '.' : '');
     }
     if (doi) { v += ' doi:' + doi; a += ' https://doi.org/' + doi; }
