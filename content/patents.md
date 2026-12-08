@@ -36,6 +36,10 @@ sections:
         - **Спосіб визначення рівня гомеостатичних зсувів у спортсменів** [Method for assessment of homeostatic shifts in body of sportsman] — В. С. Соколовський, О. П. Романчук, Д. Ю. Андронов, І. І. Бондарєв. Declarative patent of Ukraine for invention UA 34077; application 99062986, filed 01.06.1999; published 15.02.2001, Bull. No. 1. Proprietor: Odesa State Medical University. <span class="ck" data-k="pat-34077"></span>
         - **Спосіб діагностики змін гомеостазу у спортсменів-чоловіків, що спеціалізуються у бігу на понаддовгі дистанції** [Method for diagnostics of homeostasis changes in sportsman-men specialized on long-distance races] — В. С. Соколовський, Т. В. Сочинська, О. Л. Плакида, Ю. О. Перевощиков, О. П. Романчук. Declarative patent of Ukraine for invention UA 30959; application 98063299, filed 24.06.1998; published 15.12.2000, Bull. No. 7. Proprietor: Odesa State Medical University. <span class="ck" data-k="pat-30959"></span>
 
+        ### Copyright registration
+
+        - ![Certificate of copyright registration No. 46065](/patents/copyright-46065.jpg) **Визначення рівня фізичної підготовленості дітей дошкільного віку** [Determining the level of physical fitness of preschool children] — В. В. Бєсєда, О. П. Романчук. Certificate of registration of copyright in a work No. 46065 (literary written work of a scientific nature); registered 19.10.2012 by the State Intellectual Property Service of Ukraine.
+
         See also: [Publications](/publications/) · [Journal articles](/publications/articles/)
     design:
       columns: '1'
