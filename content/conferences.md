@@ -1,6 +1,6 @@
 ---
 title: 'Conference proceedings'
-description: 'Proceedings of the annual Odesa conferences on physical education, sport and sports medicine (2010–2016), organised and compiled by Oleksandr P. Romanchuk as chair of the organising committee, with open full texts and DOIs on Zenodo.'
+description: 'Proceedings of the annual Odesa conferences on physical education, sport and sports medicine (2010–2016), edited and compiled by Oleksandr P. Romanchuk as chair of the editorial board, with open full texts and DOIs on Zenodo.'
 date: 2026-12-06
 type: landing
 
@@ -11,7 +11,7 @@ sections:
       title: 'Conference proceedings'
       subtitle: ''
       text: |-
-        Proceedings of the annual conferences held each April in Odesa (2010–2016) at South Ukrainian National Pedagogical University named after K. D. Ushynsky. O. P. Romanchuk chaired the organising committee of these conferences and compiled the proceedings. Each volume is deposited on Zenodo with its full text and DOI; the individual abstracts are deposited as separate records referring to the pages of the volume. Abstracts are in Ukrainian and Russian. Titles of Ukrainian- and Russian-language works are given in the original language, followed by an English translation in square brackets. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
+        Proceedings of the annual conferences held each April in Odesa (2010–2016) at South Ukrainian National Pedagogical University named after K. D. Ushynsky. O. P. Romanchuk chaired the editorial board of these proceedings and compiled them. Each volume is deposited on Zenodo with its full text and DOI; the individual abstracts are deposited as separate records referring to the pages of the volume. Abstracts are in Ukrainian and Russian. Titles of Ukrainian- and Russian-language works are given in the original language, followed by an English translation in square brackets. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
         ### International scientific and practical conference
 
