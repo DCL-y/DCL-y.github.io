@@ -38,7 +38,8 @@ sections:
 
         ### Copyright registration
 
-        - ![Certificate of copyright registration No. 46065](/patents/copyright-46065.jpg) **Визначення рівня фізичної підготовленості дітей дошкільного віку** [Determining the level of physical fitness of preschool children] — В. В. Бєсєда, О. П. Романчук. Certificate of registration of copyright in a work No. 46065 (literary written work of a scientific nature); registered 19.10.2012 by the State Intellectual Property Service of Ukraine.
+        - ![Certificate of copyright registration No. 152220](/patents/copyright-152220.jpg) **Спортивна медицина** (підручник) [Sports medicine (textbook)] — Є. Л. Михалюк, В. В. Клапчук, О. П. Романчук. Certificate of registration of copyright in a work No. 152220; registered 28.10.2026 by the Ukrainian National Office for Intellectual Property and Innovations (UANIPIO). The work: Львів: Марченко Т. В., 2025. 337 с. <span class="ck" data-k="cr-152220"></span>
+        - ![Certificate of copyright registration No. 46065](/patents/copyright-46065.jpg) **Визначення рівня фізичної підготовленості дітей дошкільного віку** [Determining the level of physical fitness of preschool children] — В. В. Бєсєда, О. П. Романчук. Certificate of registration of copyright in a work No. 46065 (literary written work of a scientific nature); registered 19.10.2012 by the State Intellectual Property Service of Ukraine. <span class="ck" data-k="cr-46065"></span>
 
         See also: [Publications](/publications/) · [Journal articles](/publications/articles/)
     design:
