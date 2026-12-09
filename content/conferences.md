@@ -33,6 +33,11 @@ sections:
         - ![Cover: Current problems of physical training of various population groups](/manuals/ushynsky-student-2011-proceedings.jpg) **Сучасні проблеми фізичної підготовки різних груп населення** [Current problems of physical training of various population groups] — II All-Ukrainian Electronic Scientific and Practical Conference of Students and Young Scientists, 28 April 2011. Odesa: Bukaiev V. V., 2011, 94 pp. 45 abstracts. [DOI: 10.5281/zenodo.23353559](https://doi.org/10.5281/zenodo.23353559) <span class="ck" data-k="s2011"></span>
         - ![Cover: Theoretical foundations of individualising physical training in physical culture and sport](/manuals/ushynsky-student-2010-proceedings.jpg) **Теоретичні засади індивідуалізації фізичної підготовки при заняттях фізичною культурою та спортом** [Theoretical foundations of individualising physical training in physical culture and sport] — I All-Ukrainian Electronic Scientific and Practical Conference of Students and Young Scientists, 30 April 2010. Odesa: Bukaiev V. V., 2010. 40 abstracts. [DOI: 10.5281/zenodo.23353555](https://doi.org/10.5281/zenodo.23353555) <span class="ck" data-k="s2010"></span>
 
+        ### Organising roles at other conferences
+
+        - Member of the organising committee — **Сучасні проблеми фармакології, косметології та аромології** [Current problems of pharmacology, cosmetology and aromology], Scientific and Practical Conference, Odesa Medical Institute of the International Humanitarian University, Odesa, 4 October 2019.
+        - Head of the section «Медицина та фармація» [Medicine and pharmacy] — **Чорноморські наукові студії** [Black Sea scientific studies], VI All-Ukrainian Multidisciplinary Conference, International Humanitarian University, Odesa, 15 May 2020 (section session held online).
+
         Individual abstracts by O. P. Romanchuk and co-authors, including those in these volumes, are listed under [Conference abstracts](/publications/abstracts/).
 
         See also: [Publications](/publications/) · [Conference abstracts](/publications/abstracts/) · [Monographs and book chapters](/publications/monographs/)
