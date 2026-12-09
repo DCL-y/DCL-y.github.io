@@ -14,7 +14,13 @@ sections:
       text: |-
         [Publications](/publications/) › Conference abstracts
 
-        Abstracts and short conference papers by O. P. Romanchuk and co-authors (319): abstracts in the Odesa conference volumes listed under [Conference proceedings](/conferences/), abstracts at other conferences and congresses, and abstracts published in journal supplements. Records deposited on Zenodo link to their open full text. For abstracts of 1997–2021 taken from the author's 2016 publication list, which names co-authors without their order, O. P. Romanchuk is listed first. Titles of Ukrainian- and Russian-language works are given in the original language, followed by an English translation in square brackets. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
+        Abstracts and short conference papers by O. P. Romanchuk and co-authors (322): abstracts in the Odesa conference volumes listed under [Conference proceedings](/conferences/), abstracts at other conferences and congresses, and abstracts published in journal supplements. Records deposited on Zenodo link to their open full text. For abstracts of 1997–2021 taken from the author's 2016 publication list, which names co-authors without their order, O. P. Romanchuk is listed first. Titles of Ukrainian- and Russian-language works are given in the original language, followed by an English translation in square brackets. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
+
+        **2025**
+
+        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025: poster](/uploads/posters/Poster_EFSMA_Romanchuk.jpg) **Sex differences of cardiorespiratory variability in athletes** — Romanchuk O. P. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S911"></span>
+        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025: poster](/uploads/posters/Poster_EFSMA_Romanchuk_Panenko.jpg) **Gender-specific changes in cardiorespiratory regulation under the influence of manual therapy of the thoracic spine** — Romanchuk O. P., Panenko A. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S912"></span>
+        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025: poster](/uploads/posters/Poster_EFSMA_Guzii_Romanchuk.jpg) **A multifunctional approach to the current monitoring of the athletes' functional state** — Guzii O., Romanchuk O. P. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S913"></span>
 
         **2024**
 
