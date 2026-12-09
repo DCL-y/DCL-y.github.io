@@ -18,9 +18,9 @@ sections:
 
         **2025**
 
-        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025: poster](/uploads/posters/Poster_EFSMA_Romanchuk.jpg) **Sex differences of cardiorespiratory variability in athletes** — Romanchuk O. P. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S911"></span>
-        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025: poster](/uploads/posters/Poster_EFSMA_Romanchuk_Panenko.jpg) **Gender-specific changes in cardiorespiratory regulation under the influence of manual therapy of the thoracic spine** — Romanchuk O. P., Panenko A. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S912"></span>
-        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025: poster](/uploads/posters/Poster_EFSMA_Guzii_Romanchuk.jpg) **A multifunctional approach to the current monitoring of the athletes' functional state** — Guzii O., Romanchuk O. P. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S913"></span>
+        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025](/chapters/efsma-2025-bucharest-congress-banner.jpg) **Sex differences of cardiorespiratory variability in athletes** — Romanchuk O. P. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S911"></span>
+        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025](/chapters/efsma-2025-bucharest-congress-banner.jpg) **Gender-specific changes in cardiorespiratory regulation under the influence of manual therapy of the thoracic spine** — Romanchuk O. P., Panenko A. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S912"></span>
+        - ![Cover: 13th EFSMA Congress of Sports Medicine, Bucharest 2025](/chapters/efsma-2025-bucharest-congress-banner.jpg) **A multifunctional approach to the current monitoring of the athletes' functional state** — Guzii O., Romanchuk O. P. *13th EFSMA Congress of Sports Medicine «Sharing Knowledge Beyond Information» (Bucharest, Romania, 25–27 September 2025)*. <span class="ck" data-k="S913"></span>
 
         **2024**
 
