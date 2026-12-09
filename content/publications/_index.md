@@ -21,7 +21,7 @@ sections:
         3. **[Teaching editions](/publications/teaching/)** — textbooks, teaching manuals, methodological recommendations and school curricula
         4. **[Patents](/patents/)** — 14 patents of Ukraine for inventions and utility models, 1998–2016
         5. **[Conference proceedings](/conferences/)** — proceedings of the Odesa conferences (2010–2016)
-        6. **[Conference abstracts](/publications/abstracts/)** — 309 abstracts and short conference papers, 1997–2023
+        6. **[Conference abstracts](/publications/abstracts/)** — 323 abstracts and short conference papers, 1997–2025
         7. **[Presentations](/talks/)** — conference talks and posters, with PDFs
     design:
       columns: '1'
