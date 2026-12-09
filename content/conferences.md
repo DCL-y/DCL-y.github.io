@@ -35,6 +35,7 @@ sections:
 
         ### Organising roles at other conferences
 
+        - Member of the organising committee — **Физическая культура, спорт и туризм. Интеграционные процессы науки и практики** [Physical culture, sport and tourism: integration processes of science and practice], VI International Scientific and Practical Conference, State University – Education-Science-Production Complex, Orel, Russia, 22–24 April 2013.
         - Member of the organising committee — **Сучасні проблеми фармакології, косметології та аромології** [Current problems of pharmacology, cosmetology and aromology], Scientific and Practical Conference, Odesa Medical Institute of the International Humanitarian University, Odesa, 4 October 2019.
         - Head of the section «Медицина та фармація» [Medicine and pharmacy] — **Чорноморські наукові студії** [Black Sea scientific studies], VI All-Ukrainian Multidisciplinary Conference, International Humanitarian University, Odesa, 15 May 2020 (section session held online).
 
