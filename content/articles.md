@@ -240,7 +240,7 @@ sections:
 
         - **[Differentiation of Hemodynamics of Top Athletes Depending on Heart Rate Variability after Training](/publications/romanchuk-2017-56/)** — Guzii O., Romanchuk O. P. *Journal of Advances in Medicine and Medical Research*. 2017;22(3):1–10. [DOI: 10.9734/jammr/2017/33619](https://doi.org/10.9734/jammr/2017/33619) <span class="ck" data-k="romanchuk-2017-56"></span>
         - **Тести з керованим диханням в оцінці варіабельності параметрів кардіореспіраторної системи спортсменів** [Tests with controlled respiration in assessing the variability of the parameters of the cardiorespiratory system of athletes] — Романчук О. П., Гузій О. В. *Наукові записки Міжнародного гуманітарного університету*. 2017;(27):84–90. [Full text](http://www.sci-notes.mgu.od.ua/archive/v27/23.pdf) · [Zenodo: 10.5281/zenodo.802948](https://doi.org/10.5281/zenodo.802948) <span class="ck" data-k="z802948"></span>
-        - **Multifunctional determinants of athletes’ health** — Guzii O. V., Romanchuk O. P. *Journal of Medicine and Health Research*. 2017;2(1):12–21. <span class="ck" data-k="L199"></span>
+        - **Multifunctional determinants of athletes’ health** — Guzii O. V., Romanchuk O. P. *Journal of Medicine and Health Research*. 2017;2(1):12–21. [Full text](https://www.ikprress.org/index.php/JOMAHR/article/view/3314) <span class="ck" data-k="L199"></span>
         - **The physical development of children with cerebral palsy in use of Bobath’s method in physical therapy course** — Bukhovets B. O., Romanchuk O. P. *Physical Education, Sport, Kinesitherapy Research Journal*. 2017;2(3):82–88. <span class="ck" data-k="L207"></span>
 
         **2016**
