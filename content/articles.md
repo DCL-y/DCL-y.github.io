@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
-        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (147)
+        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (146)
 
         ### Indexed in Scopus {#scopus}
 
@@ -304,11 +304,10 @@ sections:
 
         - **Спіроартеріокардіоритмографічні ознаки нормотензивної реакції на фізичне навантаження** [Spiroarteriocardiorhythmographic signs of a normotensive reaction to physical load] — Романчук О. П., Паненко А. В., Горбенко В. О. *Медична реабілітація, курортологія, фізіотерапія*. 2010;(1(61)):40–44. <span class="ck" data-k="uj51"></span>
         - **Особливості вегетативної регуляції кардіореспіраторної системи осіб молодого віку, що мають гіпертензивний тип реакції на дозоване фізичне навантаження** [Features of autonomic regulation cardiorespiratory system of young persons with hypertensive type of reaction to dosed physical load] — Романчук О. П., Паненко А. В., Горбенко В. О., Подгорна В. В. *Перспективи медицини та біології*. 2010;2(2):141–146. [Zenodo: 10.5281/zenodo.290284](https://doi.org/10.5281/zenodo.290284) <span class="ck" data-k="z290284"></span>
-        - **Estimation of spiroarteriocardiorhythmographic signs of primary arterial hypertension clinical course severity** — Shtanko V. A., Bekalo I. S., Romanchuk O. P. *Odessa Medical Journal*. 2010;(2):68–72. [Zenodo: 10.5281/zenodo.17227](https://doi.org/10.5281/zenodo.17227) <span class="ck" data-k="z17227"></span>
         - **Активность и тонус вегетативной нервной системы у девочек препубертатного возраста, занимающихся физической культурой и спортом** [Activity and tone of the autonomic nervous system in prepubertal girls engaged in physical culture and sport] — Романчук А. П., Тодорова В. Г., Гречко О. Д. *Научные труды НИИ физической культуры и спорта Республики Беларусь*. 2010;(9):236–238. <span class="ck" data-k="L87"></span>
         - **До питання визначення механізмів гіпертензивних реакцій на дозоване фізичне навантаження** [On the mechanisms of hypertensive responses to dosed physical load] — Романчук О. П. *Теорія і практика фізичного виховання*. 2010;1(1–2):447–455. <span class="ck" data-k="L100"></span>
         - **Толерантність до фізичних навантажень та гіпоксична стійкість організму** [Tolerance to physical loads and hypoxic resistance of the body] — Романчук О. П., Перевощиков Ю. О., Подгорна В. В. *Актуальные проблемы профессионально-прикладной физической подготовки*. 2010;(1):60–63. <span class="ck" data-k="S256"></span>
-        - **Визначення спіроартеріокардіоритмографічних ознак тяжкості перебігу первинної артеріальної гіпертензії** [Determination of spiroarteriocardiorhythmographic signs of the severity of primary arterial hypertension] — Штанько В. А., Бекало І. С., Романчук О. П. *Одеський медичний журнал*. 2010;(2):68–72. [Full text](http://files.odmu.edu.ua/journal/OMJ_2010.02/omj102.pdf) <span class="ck" data-k="L223"></span>
+        - **Визначення спіроартеріокардіоритмографічних ознак тяжкості перебігу первинної артеріальної гіпертензії** [Determination of spiroarteriocardiorhythmographic signs of the severity of primary arterial hypertension] — Штанько В. А., Бекало І. С., Романчук О. П. *Одеський медичний журнал*. 2010;(2):68–72. [Full text](http://files.odmu.edu.ua/journal/OMJ_2010.02/omj102.pdf) · [Zenodo: 10.5281/zenodo.17227](https://doi.org/10.5281/zenodo.17227) <span class="ck" data-k="L223"></span>
 
         **2009**
 
