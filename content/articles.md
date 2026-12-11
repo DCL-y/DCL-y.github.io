@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
-        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (146)
+        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (147)
 
         ### Indexed in Scopus {#scopus}
 
@@ -201,6 +201,10 @@ sections:
         ### Other journals and Zenodo deposits {#other}
 
         Articles in other journals, including papers published before 2009, and open-access copies deposited on [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220000-0001-6592-2573%22).
+
+        **2026**
+
+        - **Reporting and statistical concerns in a retrospective study of electroacupuncture for postoperative gastroparesis: a comment on Shen et al (World J Gastrointest Surg 2026)** — Romanchuk O. P. *Zenodo* (comment). 2026. [Zenodo: 10.5281/zenodo.25083078](https://doi.org/10.5281/zenodo.25083078) <span class="ck" data-k="z25083078"></span>
 
         **2021**
 
