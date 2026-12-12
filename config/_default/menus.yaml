@@ -17,3 +17,6 @@ main:
   - name: CPD
     url: /cpd/
     weight: 70
+  - name: Beyond Academia
+    url: /beyond-academia/
+    weight: 80
