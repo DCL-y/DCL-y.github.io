@@ -71,6 +71,8 @@ sections:
         ### Reference works
 
         - Biographical entry in the *Encyclopedia of Modern Ukraine* (online edition, 2025) — [esu.com.ua](https://esu.com.ua/article-892002)
+        - Bio-bibliographic index *«Професору Романчуку Олександру Петровичу – 50!»* / comp. I. Svistelnyk. Lviv: Ivan Boberskyi Lviv State University of Physical Culture, 2021. 34 p. — [repository.ldufk.edu.ua](https://repository.ldufk.edu.ua/handle/34606048/29672)
+        - Researcher profile in the *Scientists of Ukraine* database, Vernadsky National Library of Ukraine — [irbis-nbuv.gov.ua](https://irbis-nbuv.gov.ua/ASUA/0015081)
     design:
       columns: '1'
 ---
