@@ -141,55 +141,69 @@ awards:
     awarder: Ministry of Education and Science of Ukraine
     date: "2026-01-01"
     icon: hero/trophy
+    summary: '![Order of the Ministry of Education and Science of Ukraine on state scholarships](/awards/mon-2026-state-scholarship.jpg)'
   - title: Certificate of Honour
     awarder: Department of Education and Science, Odesa Regional State Administration
     date: "2024-01-01"
     icon: hero/trophy
+    summary: '![Certificate of Honour, 2024](/awards/oda-2024-certificate-of-honour.jpg)'
   - title: Letter of Commendation for cooperation in the training of football coaches
     awarder: Odesa Regional Football Association
     date: "2022-01-01"
     icon: hero/trophy
+    summary: '![Letter of Commendation, Odesa Regional Football Association](/awards/oofa-2022-commendation.jpg)'
   - title: Letter of Commendation
     awarder: Ministry of Education and Science of Ukraine
     date: "2021-10-01"
     icon: hero/trophy
+    summary: '![Letter of Commendation, Ministry of Education and Science of Ukraine](/awards/mon-2021-commendation.jpg)'
   - title: Honorary Badge of the University
     awarder: International Humanitarian University
     date: "2019-06-01"
     icon: hero/trophy
+    summary: '![Honorary Badge of the International Humanitarian University](/awards/mhu-2019-honorary-badge.jpg)'
   - title: Certificate of Honour for achievements in science
     awarder: International Humanitarian University
     date: "2017-01-01"
     icon: hero/trophy
+    summary: '![Certificate of Honour, International Humanitarian University](/awards/mhu-2017-certificate-of-honour.jpg)'
   - title: Medal "For Impeccable Medical Service"
     awarder: Association of Specialists in Sports Medicine and Exercise Therapy of Ukraine
     date: "2016-05-01"
     icon: hero/trophy
+    summary: '![Medal For Impeccable Medical Service](/awards/assm-2016-medal.jpg)'
   - title: Letter of Commendation of the Rector for contribution to the development of national science
     awarder: South Ukrainian K. D. Ushynsky National Pedagogical University
     date: "2015-06-01"
     icon: hero/trophy
+    summary: '![Letter of Commendation of the Rector, 2015](/awards/pnpu-2015-rector-commendation.jpg)'
   - title: Letter of appreciation for organising the Ukrainian Top Mini-Cadets Table Tennis Tournament
     awarder: Ukraine Table Tennis Federation
     date: "2014-01-01"
     icon: hero/trophy
+    summary: '![Letter of appreciation, Ukraine Table Tennis Federation](/awards/fntu-2014-appreciation.jpg)'
   - title: Certificate of Honour
     awarder: Education and Science Directorate, Odesa Regional State Administration
     date: "2013-03-01"
     icon: hero/trophy
+    summary: '![Certificate of Honour, 2013](/awards/oda-2013-certificate-of-honour.jpg)'
   - title: Diploma, winner in the nomination "Best Researcher of the Year"
     awarder: South Ukrainian K. D. Ushynsky National Pedagogical University
     date: "2013-02-01"
     icon: hero/trophy
+    summary: '![Diploma, Best Researcher of the Year 2013](/awards/pnpu-2013-best-researcher-diploma.jpg)'
   - title: Certificate of Honour for achievements in sports medicine, exercise therapy and physical rehabilitation
     awarder: Association of Specialists in Sports Medicine and Exercise Therapy of Ukraine
     date: "2013-01-01"
     icon: hero/trophy
+    summary: '![Certificate of Honour, Association of Specialists in Sports Medicine and Exercise Therapy of Ukraine](/awards/assm-2013-certificate-of-honour.jpg)'
   - title: Certificate of Merit, awarded jointly with the Council of Rectors of the Odesa Region
     awarder: Southern Scientific Centre of the National Academy of Sciences of Ukraine
     date: "2011-01-01"
     icon: hero/trophy
+    summary: '![Certificate of Merit, Southern Scientific Centre of the NAS of Ukraine](/awards/ssc-nasu-2011-certificate-of-merit.jpg)'
   - title: Certificate of Merit
     awarder: Education and Scientific Activity Directorate, Odesa Regional State Administration
     date: "2008-01-01"
     icon: hero/trophy
+    summary: '![Certificate of Merit, 2008](/awards/oda-2008-certificate-of-merit.jpg)'
