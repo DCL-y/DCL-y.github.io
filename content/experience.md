@@ -67,6 +67,10 @@ sections:
         - European Society of Cardiology (ESC) and European Association of Preventive Cardiology (EAPC)
         - International Federation of Sports Medicine (FIMS) — individual member since 2012
         - Association of Specialists in Sports Medicine and Exercise Therapy of Ukraine — since 2007
+
+        ### Reference works
+
+        - Biographical entry in the *Encyclopedia of Modern Ukraine* (online edition, 2025) — [esu.com.ua](https://esu.com.ua/article-892002)
     design:
       columns: '1'
 ---
