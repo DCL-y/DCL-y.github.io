@@ -70,10 +70,10 @@ sections:
 
         ### Reference works
 
-        - Biographical entry in the *Encyclopedia of Modern Ukraine* (online edition, 2025) — [esu.com.ua](https://esu.com.ua/article-892002)
+        - ![Cover of «Наукова еліта Одещини», part 2](/chapters/naukova-elita-odeshchyny-2006-cover.jpg) Biographical entry in *«Наукова еліта Одещини»*. Part 2 / comp. A. Yu. Saiasov. Odesa, 2006. P. 242. ISBN 966-96182-9-5
+        - ![Cover of «КТО есть КТО в Одесском регионе», part 1](/chapters/kto-odesa-2007-cover.jpg) Biographical entry in *«КТО есть КТО в Одесском регионе»: Энциклопедия*. Part 1 / comp. M. L. Tarasova. Odesa: Even, 2007. P. 177. ISBN 978-966-8169-34-2
         - Bio-bibliographic index *«Професору Романчуку Олександру Петровичу – 50!»* / comp. I. Svistelnyk. Lviv: Ivan Boberskyi Lviv State University of Physical Culture, 2021. 34 p. — [repository.ldufk.edu.ua](https://repository.ldufk.edu.ua/handle/34606048/29672)
-        - Biographical entry in *«КТО есть КТО в Одесском регионе»: Энциклопедия*. Part 1 / comp. M. L. Tarasova. Odesa: Even, 2007. 248 p. ISBN 978-966-8169-34-2
-        - Biographical entry in *«Наукова еліта Одещини»*. Part 2 / comp. A. Yu. Saiasov. Odesa, 2006. P. 242. ISBN 966-96182-9-5
+        - Biographical entry in the *Encyclopedia of Modern Ukraine* (online edition, 2025) — [esu.com.ua](https://esu.com.ua/article-892002)
         - Researcher profile in the *Scientists of Ukraine* database, Vernadsky National Library of Ukraine — [irbis-nbuv.gov.ua](https://irbis-nbuv.gov.ua/ASUA/0015081)
     design:
       columns: '1'
