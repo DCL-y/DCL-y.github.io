@@ -64,7 +64,7 @@ sections:
 
         ### Professional societies
 
-        - European Society of Cardiology (ESC) and European Association of Preventive Cardiology (EAPC)
+        - ![EAPC membership certificate, 2026–2027](/awards/eapc-2026-membership.jpg) European Society of Cardiology (ESC) and European Association of Preventive Cardiology (EAPC)
         - ![FIMS individual membership certificate, 2022](/awards/fims-2022-individual-membership.jpg) International Federation of Sports Medicine (FIMS) — individual member since 2012
         - Association of Specialists in Sports Medicine and Exercise Therapy of Ukraine — since 2007
 
