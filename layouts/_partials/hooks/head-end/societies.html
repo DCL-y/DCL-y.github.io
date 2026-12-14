@@ -1,0 +1,13 @@
+<style>.soc-logos{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:1.25rem;margin-top:1rem}.soc-logos a{display:inline-block;line-height:0}.soc-logos img{height:40px;width:auto;margin:0}.soc-logos a:hover{opacity:.8}</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  if (location.pathname.replace(/\/+$/, '') !== '') return;
+  var col = document.querySelector('#section-resume-biography-3 .grid > div');
+  if (!col || col.querySelector('.soc-logos')) return;
+  var d = document.createElement('div');
+  d.className = 'soc-logos';
+  d.innerHTML = '<a href="https://www.escardio.org/Sub-specialty-communities/European-Association-of-Preventive-Cardiology-(EAPC)" target="_blank" rel="noopener" title="Member of the European Association of Preventive Cardiology (EAPC)"><img src="/logos/eapc-logo.png" alt="EAPC"></a>'
+    + '<a href="https://www.fims.org/" target="_blank" rel="noopener" title="Individual member of the International Federation of Sports Medicine (FIMS)"><img src="/logos/fims-logo.png" alt="FIMS"></a>';
+  col.appendChild(d);
+});
+</script>
