@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
-        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (146)
+        [Scopus](#scopus) (44) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (147)
 
         ### Indexed in Scopus {#scopus}
 
@@ -90,7 +90,6 @@ sections:
         - **Сучасні підходи до об’єктивізації функціонального стану організму спортсменів при поточних обстеженнях** [Modern approaches to objectification of the athlete's body functional state during current examinations] — Романчук О. П., Гузій О. В. *Фізична реабілітація та рекреаційно-оздоровчі технології*. 2020;5(1):8–18. [DOI: 10.15391/prrht.2020-5(1).02](https://doi.org/10.15391/prrht.2020-5(1).02) · [Zenodo: 10.5281/zenodo.3903660](https://doi.org/10.5281/zenodo.3903660) <span class="ck" data-k="z3903660"></span>
         - **Центральний рівень сенсомоторної регуляції спортсменів при формуванні перенапруження серцево-судинної системи** [The central level of sensorimotor regulation of athletes during the formation of the cardiovascular system overstrain] — Романчук О. П., Гузій О. В. *Фізична реабілітація та рекреаційно-оздоровчі технології*. 2020;5(1):41–51. [DOI: 10.15391/prrht.2020-5(1).06](https://doi.org/10.15391/prrht.2020-5(1).06) · [Zenodo: 10.5281/zenodo.3903485](https://doi.org/10.5281/zenodo.3903485) <span class="ck" data-k="z3903485"></span>
         - **Відношення висококваліфікованих спортсменів до засобів відновлення організму в умовах навчально-тренувального процесу** [Attitude of highly qualified athletes to means of body recovery in the conditions of educational and training process] — Гузій О. В., Магльований А. В., Романчук О. П., Трач В. М. *Фізична реабілітація та рекреаційно-оздоровчі технології*. 2020;5(3):12–20. [DOI: 10.15391/prrht.2020-5(3).02](https://doi.org/10.15391/prrht.2020-5(3).02) · [Zenodo: 10.5281/zenodo.4449851](https://doi.org/10.5281/zenodo.4449851) <span class="ck" data-k="z4449851"></span>
-        - **Аналіз способів відновлення, яким надають перевагу висококваліфіковані спортсмени з різним типом регуляції серцевого ритму** [Analysis of recovery methods preferred by highly qualified athletes with different types of heart rate regulation] — Гузій О. В., Романчук О. П., Магльований А. В. *Фізична реабілітація та рекреаційно-оздоровчі технології*. 2020;5(4):15–18. [Journal page](https://journals.uran.ua/frir_journal/article/view/229971) · [Zenodo: 10.5281/zenodo.4449871](https://doi.org/10.5281/zenodo.4449871) <span class="ck" data-k="z4449871"></span>
 
         **2019**
 
@@ -217,6 +216,7 @@ sections:
         **2020**
 
         - **Автономна регуляція кардіореспіраторної системи при формуванні гіпертензивного статусу в осіб молодого віку** [Autonomous regulation of the cardiorespiratory system during the formation of hypertensive status in young people] — Романчук О. П. *Наукові записки Міжнародного гуманітарного університету*. 2020;(32):135–139. [Full text](http://www.sci-notes.mgu.od.ua/archive/v32/34.pdf) · [Zenodo: 10.5281/zenodo.3871790](https://doi.org/10.5281/zenodo.3871790) <span class="ck" data-k="z3871790"></span>
+        - **Аналіз способів відновлення, яким надають перевагу висококваліфіковані спортсмени з різним типом регуляції серцевого ритму** [Analysis of recovery methods preferred by highly qualified athletes with different types of heart rate regulation] — Гузій О. В., Романчук О. П., Магльований А. В. *Фізична реабілітація та рекреаційно-оздоровчі технології*. 2020;5(4):15–18. [Journal page](https://journals.uran.ua/frir_journal/article/view/229971) · [Zenodo: 10.5281/zenodo.4449871](https://doi.org/10.5281/zenodo.4449871) <span class="ck" data-k="z4449871"></span>
 
         **2019**
 
