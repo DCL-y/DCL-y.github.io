@@ -46,17 +46,17 @@
 #section-resume-experience .gap-16 > div:nth-child(2) .prose { font-size: .8rem; line-height: 1.3; }
 #section-resume-experience .gap-16 > div:nth-child(2) .prose p { margin: 0; }
 /* Education on the home page: compact one-line rows */
-#section-resume-biography-3 .grid.gap-6 { display: flex !important; flex-direction: column; gap: .35rem; }
-#section-resume-biography-3 .grid.gap-6 > div { padding: .4rem .9rem; border-radius: .5rem; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
-#section-resume-biography-3 .grid.gap-6 > div > .flex { gap: .6rem; align-items: center; }
-#section-resume-biography-3 .grid.gap-6 > div > .flex > div:first-child { width: 1.5rem; height: 1.5rem; box-shadow: none; }
-#section-resume-biography-3 .grid.gap-6 > div > .flex > div:first-child svg { width: .8rem; height: .8rem; }
-#section-resume-biography-3 .grid.gap-6 > div > .flex > div:last-child { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .5rem; }
-#section-resume-biography-3 .grid.gap-6 p:nth-child(1) { font-size: .95rem; line-height: 1.35; order: 1; }
-#section-resume-biography-3 .grid.gap-6 p:nth-child(3) { font-size: .85rem; order: 2; color: var(--color-primary-600, #0d9488); }
-#section-resume-biography-3 .grid.gap-6 p:nth-child(3)::before { content: "·"; margin-right: .5rem; color: #9ca3af; }
-#section-resume-biography-3 .grid.gap-6 p:nth-child(2) { order: 3; margin: 0 0 0 auto; font-size: .8rem; }
-#section-resume-biography-3 .grid.gap-6 p:nth-child(n+4) { order: 4; flex-basis: 100%; font-size: .8rem; margin: 0; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 { display: flex !important; flex-direction: column; gap: .35rem; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 > div { padding: .4rem .9rem; border-radius: .5rem; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 > div > .flex { gap: .6rem; align-items: center; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 > div > .flex > div:first-child { width: 1.5rem; height: 1.5rem; box-shadow: none; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 > div > .flex > div:first-child svg { width: .8rem; height: .8rem; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 > div > .flex > div:last-child { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .5rem; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 p:nth-child(1) { font-size: .95rem; line-height: 1.35; order: 1; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 p:nth-child(3) { font-size: .85rem; order: 2; color: var(--color-primary-600, #0d9488); }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 p:nth-child(3)::before { content: "·"; margin-right: .5rem; color: #9ca3af; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 p:nth-child(2) { order: 3; margin: 0 0 0 auto; font-size: .8rem; }
+#section-resume-biography-3 .grid.xl\:grid-cols-3 p:nth-child(n+4) { order: 4; flex-basis: 100%; font-size: .8rem; margin: 0; }
 /* Awards: thumbnail to the left of the entry */
 #section-resume-awards .flex-col.gap-6 > div:has(img) { display: grid; grid-template-columns: auto 1fr; column-gap: 1.25rem; align-items: start; }
 #section-resume-awards .flex-col.gap-6 > div:has(img) > h5 { grid-column: 2; grid-row: 1; }
@@ -70,4 +70,9 @@
 #beyond-academia ul:has(img) > li { padding-left: 0; overflow: hidden; margin-bottom: 1rem; }
 #beyond-academia li > figure { float: left; width: 72px; margin: .2rem 1.25rem .4rem 0 !important; }
 #beyond-academia li > figure img { width: 72px !important; height: auto; margin: 0 !important; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+/* Home page profile: smaller serif name, justified summary */
+#section-resume-biography-3 .md\:col-span-4 h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.6rem; letter-spacing: .01em; line-height: 1.2; }
+#section-resume-biography-3 .md\:col-span-4 h1 + p { font-size: .95rem; font-weight: 600; }
+#section-resume-biography-3 .md\:col-span-4 h1 ~ p:not(:first-of-type) { font-size: .85rem; line-height: 1.35; }
+#section-resume-biography-3 .bio-text { text-align: justify; hyphens: auto; font-size: .95rem; line-height: 1.6; }
 </style>
