@@ -75,4 +75,8 @@
 #section-resume-biography-3 .md\:col-span-4 h1 + p { font-size: .95rem; font-weight: 600; }
 #section-resume-biography-3 .md\:col-span-4 h1 ~ p:not(:first-of-type) { font-size: .85rem; line-height: 1.35; }
 #section-resume-biography-3 .bio-text { text-align: justify; hyphens: auto; font-size: .95rem; line-height: 1.6; }
+/* CV service section: thumbnails to the left of entries */
+#service li:has(> figure) { overflow: hidden; margin-bottom: .8rem; }
+#service li > figure { float: left; width: 72px; margin: .2rem 1rem .3rem 0 !important; }
+#service li > figure img { width: 72px !important; height: auto; margin: 0 !important; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
 </style>
