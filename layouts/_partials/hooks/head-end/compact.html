@@ -28,4 +28,21 @@
 .page-body a[href="https://ldufk.edu.ua/"]::before { background-image: url(/images/logos/ldufk.png); }
 .ix { display: inline-block; font-size: .68em; font-weight: 700; line-height: 1.5; padding: 0 .4em; margin-left: .35em; border-radius: 3px; vertical-align: .12em; color: #fff; }
 .ix-wos { background: #5e33bf; }
+/* Education on the CV page: compact one-line rows */
+#section-resume-experience .gap-16 > div:nth-child(2) .space-y-8 > * { margin-block: 0 !important; }
+#section-resume-experience .gap-16 > div:nth-child(2) .space-y-8 > * + * { margin-top: .35rem !important; }
+#section-resume-experience .gap-16 > div:nth-child(2) .space-y-8 > div > .absolute { top: .35rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) .space-y-8 > div > .absolute .w-8 { width: 1.5rem; height: 1.5rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) .space-y-8 > div > .absolute svg { width: .8rem; height: .8rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) .p-6 { padding: .4rem .9rem; border-radius: .5rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) .mb-3 { margin-bottom: 0; flex-direction: row; align-items: baseline; justify-content: space-between; gap: .75rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) .mb-3 > div:first-child { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .5rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) h2 { margin-bottom: 1.5rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) h3 { font-size: .95rem; line-height: 1.35; }
+#section-resume-experience .gap-16 > div:nth-child(2) h3 + p { margin-top: 0; font-size: .85rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) h3 + p::before { content: "·"; margin-right: .5rem; color: #9ca3af; }
+#section-resume-experience .gap-16 > div:nth-child(2) .mb-3 > div:last-child { font-size: .8rem; }
+#section-resume-experience .gap-16 > div:nth-child(2) .mb-3 > div:last-child svg { display: none; }
+#section-resume-experience .gap-16 > div:nth-child(2) .prose { font-size: .8rem; line-height: 1.3; }
+#section-resume-experience .gap-16 > div:nth-child(2) .prose p { margin: 0; }
 </style>
