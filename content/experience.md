@@ -53,7 +53,7 @@ sections:
 
         - **National Research Foundation of Ukraine** — expert, since 2020
         - **Ministry of Education and Science of Ukraine** — expert, 2022–2024
-        - **National Agency for Higher Education Quality Assurance (NAQA)** — accreditation expert
+        - ![NAQA accreditation expert online training certificate, 2021](/awards/naqa-2021-accreditation-expert-training.jpg) **National Agency for Higher Education Quality Assurance (NAQA)** — accreditation expert
         - **Lesya Ukrainka Volyn National University** — member of the Scientific Council and of the Bioethics Committee (since 2026)
 
         ### Dissertation councils
@@ -65,7 +65,7 @@ sections:
         ### Professional societies
 
         - European Society of Cardiology (ESC) and European Association of Preventive Cardiology (EAPC)
-        - International Federation of Sports Medicine (FIMS) — individual member since 2012
+        - ![FIMS individual membership certificate, 2022](/awards/fims-2022-individual-membership.jpg) International Federation of Sports Medicine (FIMS) — individual member since 2012
         - Association of Specialists in Sports Medicine and Exercise Therapy of Ukraine — since 2007
 
         ### Reference works
