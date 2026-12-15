@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
-        [Scopus](#scopus) (44) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (147)
+        [Scopus](#scopus) (44) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (148)
 
         ### Indexed in Scopus {#scopus}
 
@@ -302,6 +302,7 @@ sections:
 
         **2010**
 
+        - **Особливості реакції серцево-судинної системи на пробу з регульованим диханням у осіб з нормотензивним типом реагування на фізичне навантаження (повідомлення 1)** [Features of the cardiovascular response to a controlled-breathing test in persons with a normotensive type of response to physical load (report 1)] — Романчук О. П., Карганов М. Ю., Паненко А. В., Горбенко В. О. *Медична реабілітація, курортологія, фізіотерапія*. 2010;(1):35–39. <span class="ck" data-k="uj51b"></span>
         - **Спіроартеріокардіоритмографічні ознаки нормотензивної реакції на фізичне навантаження** [Spiroarteriocardiorhythmographic signs of a normotensive reaction to physical load] — Романчук О. П., Паненко А. В., Горбенко В. О. *Медична реабілітація, курортологія, фізіотерапія*. 2010;(1(61)):40–44. <span class="ck" data-k="uj51"></span>
         - **Особливості вегетативної регуляції кардіореспіраторної системи осіб молодого віку, що мають гіпертензивний тип реакції на дозоване фізичне навантаження** [Features of autonomic regulation cardiorespiratory system of young persons with hypertensive type of reaction to dosed physical load] — Романчук О. П., Паненко А. В., Горбенко В. О., Подгорна В. В. *Перспективи медицини та біології*. 2010;2(2):141–146. [Zenodo: 10.5281/zenodo.290284](https://doi.org/10.5281/zenodo.290284) <span class="ck" data-k="z290284"></span>
         - **Активность и тонус вегетативной нервной системы у девочек препубертатного возраста, занимающихся физической культурой и спортом** [Activity and tone of the autonomic nervous system in prepubertal girls engaged in physical culture and sport] — Романчук А. П., Тодорова В. Г., Гречко О. Д. *Научные труды НИИ физической культуры и спорта Республики Беларусь*. 2010;(9):236–238. <span class="ck" data-k="L87"></span>
