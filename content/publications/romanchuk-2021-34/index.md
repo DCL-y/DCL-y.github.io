@@ -10,7 +10,7 @@ publishDate: '2026-12-04T16:14:26.710589Z'
 publication_types:
 - article-journal
 publication: '*Art of Medicine*'
-doi: 10.21802/artm.2020.4.16.28.
+doi: 10.21802/artm.2020.4.16.28
 abstract: 'Objective: to determine the HRV changes in highly qualified athletes that
   occur in the post-loading period, during the formation of overstrains by sympathetic
   and parasympathetic types. Research methods. 202 highly qualified male athletes
