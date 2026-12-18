@@ -7,14 +7,11 @@ authors:
 - Yaroslav Svyshch
 - Oksana Guzii
 date: '2026-08-01'
-publishDate: '2026-12-04T16:14:26.499762Z'
+publishDate: '2026-12-18T22:53:23.389101Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'
 doi: 10.1007/s00421-026-06385-5
-links:
-- name: 'WoS: 001844215200001'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001844215200001
 abstract: 'INTRODUCTION: Physical training reshapes cardiovascular and autonomic regulation,
   yet the resting divergence between general- and strength-endurance loading is poorly
   characterized in cadets. METHODS: In this observational study, male cadets administratively

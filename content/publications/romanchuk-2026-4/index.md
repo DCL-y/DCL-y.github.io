@@ -4,7 +4,7 @@ title: 'Фізична реабілітація та спортивна меди
 authors:
 - Oleksandr Romanchuk
 date: '2026-08-01'
-publishDate: '2026-12-04T16:14:26.466659Z'
+publishDate: '2026-12-18T22:53:23.359075Z'
 publication_types:
 - book
 publication: '*Vydavets Marchenko T. V.*'

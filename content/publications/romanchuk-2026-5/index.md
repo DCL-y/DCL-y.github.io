@@ -6,7 +6,7 @@ authors:
 - Oleh Yakovenko
 - Alla Hrytsiuk
 date: '2026-08-01'
-publishDate: '2026-12-04T16:14:26.473732Z'
+publishDate: '2026-12-18T22:53:23.364941Z'
 publication_types:
 - book
 publication: '*Mahnoliia 2006*'

@@ -8,7 +8,7 @@ authors:
 - Stepan Sereda
 - Marian Ostrovskyy
 date: '2023-03-01'
-publishDate: '2026-12-04T16:14:26.610380Z'
+publishDate: '2026-12-18T22:53:23.488755Z'
 publication_types:
 - article-journal
 publication: '*Physical Rehabilitation and Recreational Health Technologies*'

@@ -5,7 +5,7 @@ authors:
 - Oksana Guzii
 - Olexander Romanchuk
 date: '2021-03-01'
-publishDate: '2026-12-04T16:14:26.888847Z'
+publishDate: '2026-12-18T22:53:23.567478Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'

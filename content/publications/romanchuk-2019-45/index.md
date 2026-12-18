@@ -6,14 +6,11 @@ authors:
 - V. I. Velychko
 - Ya. I. Bazhora
 date: '2019-07-01'
-publishDate: '2026-12-04T16:14:27.420952Z'
+publishDate: '2026-12-18T22:53:23.607102Z'
 publication_types:
 - article-journal
 publication: '*Zaporozhye Medical Journal*'
 doi: 10.14739/2310-1210.2019.4.173191
-links:
-- name: 'WoS: 000482228300005'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:000482228300005
 abstract: 'Today asthma is defined as allergic inflammation of the respiratory tract,
   which is associated with hyperreactivity of the bronchi to various stimuli. The
   basis of asthma clinical picture forms broncho-obstructive syndrome, which is polymorphic

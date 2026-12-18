@@ -5,7 +5,7 @@ authors:
 - O. P. Romanchuk
 - O. V. Guzii
 date: '2020-06-01'
-publishDate: '2026-12-04T16:14:27.131870Z'
+publishDate: '2026-12-18T22:53:23.582855Z'
 publication_types:
 - article-journal
 publication: '*International Journal of Science Annals*'

@@ -6,7 +6,7 @@ authors:
 - O.P. Romanchuk
 - A.V. Mahlovanyi
 date: '2020-06-01'
-publishDate: '2026-12-04T16:14:27.273641Z'
+publishDate: '2026-12-18T22:53:23.595430Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'

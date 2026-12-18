@@ -6,7 +6,7 @@ authors:
 - Oleh Yakovenko
 - Oleksandr Romanchuk
 date: '2026-01-01'
-publishDate: '2026-12-04T16:14:26.537509Z'
+publishDate: '2026-12-18T22:53:23.422783Z'
 publication_types:
 - book
 publication: '*Vydavets FOP Marchenko T. V.*'

@@ -3,14 +3,11 @@ title: Cardiorespiratory dynamics during respiratory maneuver in athletes
 authors:
 - Oleksandr Romanchuk
 date: '2023-10-01'
-publishDate: '2026-12-04T16:14:26.603702Z'
+publishDate: '2026-12-18T22:53:23.482718Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Network Physiology*'
 doi: 10.3389/fnetp.2023.1276899
-links:
-- name: 'WoS: 001203812900001'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001203812900001
 abstract: 'Introduction: The modern practice of sports medicine and medical rehabilitation
   requires the search for subtle criteria for the development of conditions and recovery
   of the body after diseases, which would have a prognostic value for the prevention

@@ -2,9 +2,8 @@
 title: Level of Athlete’s Health and Blood Pressure Variability
 authors:
 - A. P. Romanchuk
-- O. V. Guzii
 date: '2018-10-01'
-publishDate: '2026-12-04T16:14:27.491651Z'
+publishDate: '2026-12-18T22:53:23.633364Z'
 publication_types:
 - article-journal
 publication: '*Biomedical Journal of Scientific &amp; Technical Research*'

@@ -6,7 +6,7 @@ authors:
 - I. Polianskyi
 - O. Yasinska
 date: '2024-12-01'
-publishDate: '2026-12-04T16:14:26.583916Z'
+publishDate: '2026-12-18T22:53:23.464408Z'
 publication_types:
 - article-journal
 publication: '*Неонатологія, хірургія та перинатальна медицина*'

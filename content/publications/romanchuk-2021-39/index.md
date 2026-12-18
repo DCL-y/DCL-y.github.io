@@ -7,7 +7,7 @@ authors:
 - Fuad Feizolahi
 - Oleksandr P. Romanchuk
 date: '2021-12-01'
-publishDate: '2026-12-04T16:14:26.995771Z'
+publishDate: '2026-12-18T22:53:23.572690Z'
 publication_types:
 - article-journal
 publication: '*Journal of Exercise and Organ Cross Talk*'

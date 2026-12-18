@@ -4,14 +4,11 @@ title: Peculiarities of cardio-respiratory relationships in qualified athletes w
 authors:
 - Oleksandr Romanchuk
 date: '2025-01-01'
-publishDate: '2026-12-04T16:14:26.556836Z'
+publishDate: '2026-12-18T22:53:23.439892Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Sports and Active Living*'
 doi: 10.3389/fspor.2024.1451643
-links:
-- name: 'WoS: 001406292700001'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001406292700001
 abstract: Our goal was to determine the differences in changes in cardiovascular and
   cardiorespiratory interaction indicators during a respiratory maneuver with a change
   in breathing rate in athletes with different types of heart rate regulation. The
