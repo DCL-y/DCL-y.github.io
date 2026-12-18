@@ -1,0 +1,56 @@
+{{- if .IsHome -}}
+{{- $img := "" -}}
+{{- with resources.Get "media/authors/me.jpg" -}}{{- $img = (.Fill "400x400 Center").Permalink -}}{{- end -}}
+{{- $org := slice
+  (dict "@type" "CollegeOrUniversity" "name" "Lesya Ukrainka Volyn National University" "url" "https://vnu.edu.ua/" "department" (dict "@type" "Organization" "name" "Department of Internal and Family Medicine"))
+  (dict "@type" "CollegeOrUniversity" "name" "Ivan Boberskyi Lviv State University of Physical Culture" "url" "https://ldufk.edu.ua/" "department" (dict "@type" "Organization" "name" "Department of Therapy and Rehabilitation"))
+-}}
+{{- $ids := slice
+  (dict "@type" "PropertyValue" "propertyID" "ORCID" "value" "0000-0001-6592-2573")
+  (dict "@type" "PropertyValue" "propertyID" "Scopus Author ID" "value" "55344884100")
+  (dict "@type" "PropertyValue" "propertyID" "Web of Science ResearcherID" "value" "M-8661-2013")
+-}}
+{{- $members := slice
+  (dict "@type" "Organization" "name" "European Society of Cardiology" "url" "https://www.escardio.org/")
+  (dict "@type" "Organization" "name" "European Association of Preventive Cardiology")
+  (dict "@type" "Organization" "name" "International Federation of Sports Medicine (FIMS)" "url" "https://www.fims.org/")
+  (dict "@type" "Organization" "name" "European College of Sport Science" "url" "https://www.sport-science.org/")
+-}}
+{{- $alumni := slice
+  (dict "@type" "CollegeOrUniversity" "name" "Odesa State Medical University")
+  (dict "@type" "CollegeOrUniversity" "name" "Dnipropetrovsk State Medical Academy")
+  (dict "@type" "CollegeOrUniversity" "name" "Sumy State Pedagogical University named after A. S. Makarenko")
+-}}
+{{- $ld := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "@id" (print site.BaseURL "#person")
+  "name" "Oleksandr P. Romanchuk"
+  "givenName" "Oleksandr"
+  "additionalName" "Petrovych"
+  "familyName" "Romanchuk"
+  "alternateName" (slice "Романчук Олександр Петрович" "Romanchuk OP" "Romanchuk O" "Romanchuk AP" "Alexander Romanchuk")
+  "honorificSuffix" "MD, DSc"
+  "jobTitle" "Professor"
+  "description" "Doctor of Medical Sciences, professor of sports medicine and exercise therapy; research on cardiovascular autonomic physiology and spiroarteriocardiorhythmography (SACR)."
+  "url" site.BaseURL
+  "email" "mailto:Romanchuk.Oleksandr@vnu.edu.ua"
+  "worksFor" $org
+  "affiliation" $org
+  "alumniOf" $alumni
+  "memberOf" $members
+  "identifier" $ids
+  "knowsAbout" (slice "Cardiorespiratory interaction" "Autonomic regulation of circulation" "Athlete monitoring, overreaching and overtraining" "Physical and rehabilitation medicine" "Spiroarteriocardiorhythmography (SACR)" "Sports medicine")
+  "sameAs" (slice
+    "https://orcid.org/0000-0001-6592-2573"
+    "https://scholar.google.com/citations?user=meCsBDEAAAAJ"
+    "https://www.scopus.com/authid/detail.uri?authorId=55344884100"
+    "https://www.webofscience.com/wos/author/record/M-8661-2013"
+    "https://loop.frontiersin.org/people/2051596/overview"
+    "https://www.researchgate.net/profile/Oleksandr-Romanchuk"
+    "https://referencecitationanalysis.com/00039453"
+    "https://github.com/DCL-y")
+-}}
+{{- with $img }}{{ $ld = merge $ld (dict "image" .) }}{{ end }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end -}}
