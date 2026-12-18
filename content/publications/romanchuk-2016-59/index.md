@@ -2,7 +2,7 @@
 title: Sensitivity of arterial baroreflex in the terms of body recovery after training
   load
 authors:
-- О. V. Guzii
+- O. V. Guzii
 - A. P. Romanchuk
 date: '2016-09-01'
 publishDate: '2026-12-04T16:14:27.572128Z'
