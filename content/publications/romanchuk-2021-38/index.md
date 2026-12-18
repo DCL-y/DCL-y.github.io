@@ -3,7 +3,7 @@ title: Post-loading dynamics of beat-to-beat blood pressure variability in highl
   qualified athletes
 authors:
 - Oksana Guzii
-- Оlexander Romanchuk
+- Olexander Romanchuk
 date: '2021-03-01'
 publishDate: '2026-12-04T16:14:26.888847Z'
 publication_types:
