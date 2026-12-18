@@ -1,7 +1,7 @@
 ---
 title: Heart rate variability during controlled respiration after endurance training
 authors:
-- О. V. Guzii
+- O. V. Guzii
 - A. P. Romanchuk
 date: '2017-09-01'
 publishDate: '2026-12-04T16:14:27.518458Z'
