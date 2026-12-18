@@ -8,7 +8,7 @@ authors:
 - Kyrylo S Malakhov
 - Oleksandr P Romanchuk
 - Borys M Todurov
-- Оleg A Loskutov
+- Oleg A Loskutov
 date: '2026-09-01'
 publishDate: '2026-12-04T16:14:26.512080Z'
 publication_types:
