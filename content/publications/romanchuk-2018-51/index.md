@@ -2,7 +2,7 @@
 title: Determinants of the functional state of sportsmen using heart rate variability
   measurements in tests with controlled respiration
 authors:
-- О. V. Guzii
+- O. V. Guzii
 - A. P. Romanchuk
 date: '2018-06-01'
 publishDate: '2026-12-04T16:14:27.506401Z'
