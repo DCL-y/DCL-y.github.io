@@ -5,7 +5,7 @@ authors:
 - О. П. Романчук
 - В. І. Ганіткевич
 date: '2022-01-01'
-publishDate: '2026-12-04T16:14:26.651860Z'
+publishDate: '2026-12-18T22:53:23.530100Z'
 publication_types:
 - article-journal
 publication: '*Rehabilitation and Recreation*'

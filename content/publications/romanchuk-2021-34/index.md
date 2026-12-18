@@ -6,7 +6,7 @@ authors:
 - A. P. Romanchuk
 - A. V. Mahlovanyy
 date: '2021-01-01'
-publishDate: '2026-12-04T16:14:26.710589Z'
+publishDate: '2026-12-18T22:53:23.542041Z'
 publication_types:
 - article-journal
 publication: '*Art of Medicine*'

@@ -10,14 +10,11 @@ authors:
 - Borys M Todurov
 - Oleg A Loskutov
 date: '2025-12-01'
-publishDate: '2026-12-04T16:14:26.543581Z'
+publishDate: '2026-12-18T22:53:23.427993Z'
 publication_types:
 - article-journal
 publication: '*World Journal of Cardiology*'
 doi: 10.4330/wjc.v17.i12.112141
-links:
-- name: 'WoS: 001651458100005'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001651458100005
 abstract: BACKGROUND As cardiovascular mortality continues to increase globally, percutaneous
   coronary intervention (PCI) with stent placement stands out as a cutting-edge and
   highly effective treatment for severe cardiovascular diseases. However, the inherent

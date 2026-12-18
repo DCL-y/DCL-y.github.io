@@ -10,14 +10,11 @@ authors:
 - Borys M Todurov
 - Oleg A Loskutov
 date: '2026-09-01'
-publishDate: '2026-12-04T16:14:26.512080Z'
+publishDate: '2026-12-18T22:53:23.399880Z'
 publication_types:
 - article-journal
 publication: '*World Journal of Cardiology*'
 doi: 10.4330/wjc.124700
-links:
-- name: 'WoS: 001888539400006'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001888539400006
 abstract: We respond to the editorial of Salimi and Hematpour on our study of mild
   myocardial injury during percutaneous coronary intervention detected by composite
   electrocardiography and heart rate variability indices. We agree that these indices

@@ -5,7 +5,7 @@ authors:
 - Alexander Romanchuk
 - Evdokiya Dolgier
 date: '2016-04-01'
-publishDate: '2026-12-04T16:14:27.566081Z'
+publishDate: '2026-12-18T22:53:23.683598Z'
 publication_types:
 - article-journal
 publication: '*Слобожанський науково-спортивний вісник*'

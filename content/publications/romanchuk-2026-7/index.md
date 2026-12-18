@@ -11,7 +11,7 @@ authors:
 - Jordana Barbosa da Silva
 - Raphael Martins de Abreu
 date: '2026-07-01'
-publishDate: '2026-12-04T16:14:26.486783Z'
+publishDate: '2026-12-18T22:53:23.376821Z'
 publication_types:
 - article-journal
 publication: '*Journal of Women’s &amp; Pelvic Health Physical Therapy*'

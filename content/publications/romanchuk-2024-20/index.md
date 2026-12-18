@@ -7,7 +7,7 @@ authors:
 - Anatoliy Mahliovanyi
 - Igor Smirnov
 date: '2024-01-01'
-publishDate: '2026-12-04T16:14:26.570411Z'
+publishDate: '2026-12-18T22:53:23.452016Z'
 publication_types:
 - article-journal
 publication: '*Physical Rehabilitation and Recreational Health Technologies*'

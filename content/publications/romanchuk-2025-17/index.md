@@ -7,7 +7,7 @@ authors:
 - Anatolii Panenko
 - Oleksandr Tykhorskyi
 date: '2025-06-01'
-publishDate: '2026-12-04T16:14:26.549971Z'
+publishDate: '2026-12-18T22:53:23.433857Z'
 publication_types:
 - article-journal
 publication: '*Physical Rehabilitation and Recreational Health Technologies*'

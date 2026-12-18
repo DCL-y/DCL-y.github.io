@@ -6,7 +6,7 @@ authors:
 - Oksana V. Guzii
 - Raphael Martins Abreu
 date: '2026-11-01'
-publishDate: '2026-12-04T16:14:26.460242Z'
+publishDate: '2026-12-18T22:53:23.353468Z'
 publication_types:
 - article-journal
 publication: '*Scientific Reports*'

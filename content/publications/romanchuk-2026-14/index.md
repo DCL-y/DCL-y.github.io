@@ -4,7 +4,7 @@ authors:
 - Oleksandr Romanchuk
 - Oksana Guzii
 date: '2026-01-01'
-publishDate: '2026-12-04T16:14:26.531464Z'
+publishDate: '2026-12-18T22:53:23.417566Z'
 publication_types:
 - book
 publication: '*Vydavets FOP Marchenko T. V.*'

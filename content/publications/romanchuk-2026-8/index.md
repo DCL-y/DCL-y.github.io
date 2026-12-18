@@ -12,14 +12,11 @@ authors:
 - Anton Popov
 - Petro Stetsyuk
 date: '2026-02-01'
-publishDate: '2026-12-04T16:14:26.493199Z'
+publishDate: '2026-12-18T22:53:23.382987Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Psychology*'
 doi: 10.3389/fpsyg.2026.1688230
-links:
-- name: 'WoS: 001713118400001'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001713118400001
 abstract: 'The implementation of objective methods for rapid assessment of the psychological
   and physiological readiness of military personnel is an extremely relevant task.
   The cardiovascular system acts as a “mirror” of functional and psychological state.

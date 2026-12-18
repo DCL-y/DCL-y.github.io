@@ -6,7 +6,7 @@ authors:
 - Anatoliy Mahlovanyi
 - Volodymyr Trach
 date: '2019-12-01'
-publishDate: '2026-12-04T16:14:27.438912Z'
+publishDate: '2026-12-18T22:53:23.613231Z'
 publication_types:
 - article-journal
 publication: '*Journal of Physical Education and Sport*'

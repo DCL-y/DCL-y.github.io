@@ -5,7 +5,7 @@ authors:
 - Oksana Guzii
 - Alexander Romanchuk
 date: '2017-01-01'
-publishDate: '2026-12-04T16:14:27.551718Z'
+publishDate: '2026-12-18T22:53:23.670636Z'
 publication_types:
 - article-journal
 publication: '*Journal of Advances in Medicine and Medical Research*'
