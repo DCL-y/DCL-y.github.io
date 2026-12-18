@@ -2,9 +2,9 @@
 title: POST-LOADING DYNAMICS OF HEART RATE VARIABILITY INDICES IN HIGHLY QUALIFIED
   ATHLETES IN THE FORMATION OF OVERSTRAINS BY SYMPATHETIC AND PARASYMPATHETIC TYPES
 authors:
-- О. V. Guzii
-- A. Р. Romanchuk
-- A. V. Мahlovanyy
+- O. V. Guzii
+- A. P. Romanchuk
+- A. V. Mahlovanyy
 date: '2021-01-01'
 publishDate: '2026-12-04T16:14:26.710589Z'
 publication_types:
