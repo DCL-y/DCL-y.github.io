@@ -3,7 +3,7 @@ title: Assessment of individual changes in the activity of the athletes cardiore
   system during current examinations
 authors:
 - O.V. Guzii
-- О.P. Romanchuk
+- O.P. Romanchuk
 date: '2021-09-01'
 publishDate: '2026-12-04T16:14:26.784806Z'
 publication_types:
