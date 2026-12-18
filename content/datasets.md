@@ -1,7 +1,7 @@
 ---
 title: 'Research datasets'
 description: 'Open research datasets and analysis code by Oleksandr P. Romanchuk deposited in Mendeley Data: spiroarteriocardiorhythmography (SACR) recordings, paced-breathing tests, heart rate and blood pressure variability in athletes and patients with hypertension.'
-date: 2026-12-19
+date: 2026-12-18
 type: landing
 
 sections:
