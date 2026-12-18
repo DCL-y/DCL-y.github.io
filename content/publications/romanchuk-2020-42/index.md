@@ -4,7 +4,7 @@ title: Sensorimotor Indicators as Criteria of the Intense Physical Loads Influen
 authors:
 - O. V. Guzii
 - A. P. Romanchuk
-- A. V. Мahlovanyy
+- A. V. Mahlovanyy
 date: '2020-04-01'
 publishDate: '2026-12-04T16:14:27.180713Z'
 publication_types:
