@@ -5,7 +5,7 @@ authors:
 - Bozhena O. Bukhovets
 - Alexander P. Romanchuk
 date: '2018-09-01'
-publishDate: '2026-12-04T16:14:27.500218Z'
+publishDate: '2026-12-23T08:38:27.764754Z'
 publication_types:
 - article-journal
 publication: '*Turkish Journal of Kinesiology*'

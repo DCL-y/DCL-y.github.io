@@ -4,7 +4,7 @@ title: Comparative features of the immediate impact of manual therapy traction m
 authors:
 - Oleksandr Romanchuk
 date: '2022-12-01'
-publishDate: '2026-12-04T16:14:26.623548Z'
+publishDate: '2026-12-23T08:38:27.651180Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'

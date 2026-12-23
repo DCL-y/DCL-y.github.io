@@ -6,7 +6,7 @@ authors:
 - Maryan V. Ostrovskyy
 - Oksana V. Guzii
 date: '2026-12-01'
-publishDate: '2026-12-04T16:14:26.416925Z'
+publishDate: '2026-12-23T08:38:27.501361Z'
 publication_types:
 - article-journal
 publication: '*PLOS One*'
