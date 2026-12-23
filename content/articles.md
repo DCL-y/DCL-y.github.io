@@ -25,7 +25,7 @@ sections:
 
         Each article is listed once, under the highest index that covers it. Titles of Ukrainian- and Russian-language articles are given in the original language, followed by an English translation in square brackets. Links lead to the article page on this site, the publisher DOI, the full text in the Vernadsky National Library of Ukraine (NBUV), the open-access copy on Zenodo and the Web of Science record. The **Vancouver · APA · ДСТУ** button next to each entry gives ready references in Vancouver and APA 7 (English) and in ДСТУ 8302:2015 (original language).
 
-        [Scopus](#scopus) (44) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (149)
+        [Scopus](#scopus) (45) · [Web of Science](#wos) (17) · [NBUV](#nbuv) (22) · [Other journals and Zenodo](#other) (149)
 
         ### Indexed in Scopus {#scopus}
 
@@ -46,6 +46,7 @@ sections:
         - **[Sex-dependent association between blood pressure variability reactivity to paced breathing and switching of central settings in trained athletes](/publications/romanchuk-2026-16/)** — Romanchuk O. P., Guzii O. V., Martins de Abreu R. *The Journal of Physiological Sciences*. 2026;77(1):100122. [DOI: 10.1016/j.jphyss.2026.100122](https://doi.org/10.1016/j.jphyss.2026.100122) <span class="ck" data-k="romanchuk-2026-16"></span>
         - **[Acute and overnight reorganization of cardiovascular-autonomic regulation in water-polo players: A controlled-breathing study](/publications/romanchuk-2026-17/)** — Romanchuk O. P., Ostrovskyy M. V., Guzii O. V. *PLOS One*. 2026;21(12):e0356577. [DOI: 10.1371/journal.pone.0356577](https://doi.org/10.1371/journal.pone.0356577) <span class="ck" data-k="romanchuk-2026-17"></span>
         - **[Baseline dependence of cardiorespiratory reactivity to paced breathing: mostly not the law of initial values, and what that means for reference ranges](/publications/romanchuk-2026-18/)** — Romanchuk O. P. *Physiological Measurement*. 2026. [DOI: 10.1088/1361-6579/aed282](https://doi.org/10.1088/1361-6579/aed282) <span class="ck" data-k="romanchuk-2026-18"></span>
+        - **[Respiration in autonomic function testing: a measured variable, not a confirmed instruction](/publications/romanchuk-2026-19/)** — Romanchuk O. P. *Clinical Autonomic Research*. 2026. In press. <span class="ck" data-k="romanchuk-2026-19"></span>
 
         **2025**
 
