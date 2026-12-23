@@ -12,8 +12,8 @@ sections:
       title: 'Publications'
       subtitle: ''
       text: |-
-        1. **[Journal articles](/publications/articles/)** — 232 articles, each listed once:
-           [indexed in Scopus](/publications/articles/#scopus) (44) ·
+        1. **[Journal articles](/publications/articles/)** — 233 articles, each listed once:
+           [indexed in Scopus](/publications/articles/#scopus) (45) ·
            [in Web of Science](/publications/articles/#wos) (17) ·
            [in the Vernadsky National Library of Ukraine](/publications/articles/#nbuv) (22) ·
            [other journals and Zenodo](/publications/articles/#other) (149)
