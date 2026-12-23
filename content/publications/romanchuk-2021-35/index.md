@@ -6,7 +6,7 @@ authors:
 - O. V. Guzii
 - A. V. Maglyovanyi
 date: '2021-10-01'
-publishDate: '2026-12-04T16:14:26.740777Z'
+publishDate: '2026-12-23T08:43:53.144936Z'
 publication_types:
 - article-journal
 publication: '*Ukraïnsʹkij žurnal medicini, bìologìï ta sportu*'

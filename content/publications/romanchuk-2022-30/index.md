@@ -4,7 +4,7 @@ authors:
 - Олександр Романчук
 - Василь Ганіткевич
 date: '2022-06-01'
-publishDate: '2026-12-04T16:14:26.637021Z'
+publishDate: '2026-12-23T08:43:53.105173Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'

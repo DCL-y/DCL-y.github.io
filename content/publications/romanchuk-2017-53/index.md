@@ -4,7 +4,7 @@ authors:
 - O. V. Guzii
 - A. P. Romanchuk
 date: '2017-09-01'
-publishDate: '2026-12-04T16:14:27.518458Z'
+publishDate: '2026-12-23T08:43:53.279575Z'
 publication_types:
 - article-journal
 publication: '*Journal of Physical Education and Sport*'

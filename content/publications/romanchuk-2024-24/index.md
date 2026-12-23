@@ -6,7 +6,7 @@ authors:
 - Anatolii Panenko
 - Oleksandr Romanchuk
 date: '2024-09-01'
-publishDate: '2026-12-04T16:14:26.597490Z'
+publishDate: '2026-12-23T08:43:53.060818Z'
 publication_types:
 - article-journal
 publication: '*Physical Rehabilitation and Recreational Health Technologies*'
