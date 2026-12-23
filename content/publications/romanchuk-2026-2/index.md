@@ -6,7 +6,7 @@ authors:
 - Volodymyr Temchenko
 - Sergey Kalmykov
 date: '2026-10-01'
-publishDate: '2026-12-04T16:14:26.452810Z'
+publishDate: '2026-12-23T08:38:27.515428Z'
 publication_types:
 - article-journal
 publication: '*Physical Rehabilitation and Recreational Health Technologies*'

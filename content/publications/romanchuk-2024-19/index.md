@@ -8,7 +8,7 @@ authors:
 - Sviatoslava Pashkevych
 - Oleksandr Romanchuk
 date: '2024-04-01'
-publishDate: '2026-12-04T16:14:26.563614Z'
+publishDate: '2026-12-23T08:38:27.602635Z'
 publication_types:
 - article-journal
 publication: '*Physical Rehabilitation and Recreational Health Technologies*'

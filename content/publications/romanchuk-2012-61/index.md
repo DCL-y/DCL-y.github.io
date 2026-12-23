@@ -7,7 +7,7 @@ authors:
 - M. Yu. Sorokin
 - N. B. Pankova
 date: '2012-07-01'
-publishDate: '2026-12-04T16:14:27.583537Z'
+publishDate: '2026-12-23T08:38:27.818907Z'
 publication_types:
 - article-journal
 publication: '*Human Physiology*'

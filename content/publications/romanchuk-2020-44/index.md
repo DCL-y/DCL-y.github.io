@@ -5,7 +5,7 @@ authors:
 - Alexander Romanchuk
 - Oksana Guzii
 date: '2020-12-01'
-publishDate: '2026-12-04T16:14:27.363075Z'
+publishDate: '2026-12-23T08:38:27.734600Z'
 publication_types:
 - article-journal
 publication: '*International Journal of Human Movement and Sports Sciences*'

@@ -5,7 +5,7 @@ authors:
 - Oleksandr Romanchuk
 - Vasyl Hanitkevych
 date: '2022-09-01'
-publishDate: '2026-12-04T16:14:26.675942Z'
+publishDate: '2026-12-23T08:38:27.677064Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'
