@@ -3,7 +3,6 @@ title: 'Respiration in autonomic function testing: a measured variable, not a co
 authors:
 - Oleksandr P. Romanchuk
 date: '2026-12-01'
-publishDate: '2026-12-23T09:00:00.000000Z'
 publication_types:
 - article-journal
 publication: '*Clinical Autonomic Research* (in press)'
