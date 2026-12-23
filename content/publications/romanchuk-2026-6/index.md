@@ -11,14 +11,11 @@ authors:
 - Oleksandr P. Romanchuk
 - Illya A. Chaikovsky
 date: '2026-08-01'
-publishDate: '2026-12-04T16:14:26.480289Z'
+publishDate: '2026-12-23T08:43:52.916869Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Network Physiology*'
 doi: 10.3389/fnetp.2026.1912231
-links:
-- name: 'WoS: 001861287700001'
-  url: https://www.webofscience.com/wos/woscc/full-record/WOS:001861287700001
 abstract: Combat-related stress is associated with autonomic nervous system (ANS)
   dysregulation—sympathetic predominance, reduced vagal tone, and decreased heart
   rate variability (HRV)—linked to increased cardiovascular risk. Non-pharmacological

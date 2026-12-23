@@ -6,7 +6,7 @@ authors:
 - Oksana V. Guzii
 - Raphael Martins de Abreu
 date: '2026-11-01'
-publishDate: '2026-12-04T16:14:26.427711Z'
+publishDate: '2026-12-23T08:43:52.872192Z'
 publication_types:
 - article-journal
 publication: '*The Journal of Physiological Sciences*'

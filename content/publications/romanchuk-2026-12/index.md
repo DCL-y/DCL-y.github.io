@@ -8,7 +8,7 @@ authors:
 - Yuliya Kalmykova
 - Oleksandr Romanchuk
 date: '2026-08-01'
-publishDate: '2026-12-04T16:14:26.517867Z'
+publishDate: '2026-12-23T08:43:52.974357Z'
 publication_types:
 - article-journal
 publication: '*Physical rehabilitation and recreational health technologies*'

@@ -3,7 +3,7 @@ title: The Complex Approach to a Multipurpose Estimation of a Sportsmen Conditio
 authors:
 - A. P. Romanchuk
 date: '2013-01-01'
-publishDate: '2026-12-04T16:14:27.578415Z'
+publishDate: '2026-12-23T08:43:53.330126Z'
 publication_types:
 - chapter
 publication: '*Polysystemic approach to school, sport and environment medicine*'
