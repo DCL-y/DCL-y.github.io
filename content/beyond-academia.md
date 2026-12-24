@@ -1,6 +1,6 @@
 ---
 title: 'Beyond Academia'
-description: 'Table tennis: head coach of the men''s team Burevisnyk (Odesa) in the Club Championship of Ukraine. Football: cooperation with the Odesa Regional Football Association in training football coaches.'
+description: 'Table tennis: head coach of the men''s team Burevisnyk (Odesa) in the Club Championship of Ukraine. Football: cooperation with the Odesa Regional Football Association in training football coaches. Massage: judge of the 1st Odesa Open SPA Massage Championship (2013).'
 date: 2026-12-12
 type: landing
 
@@ -22,6 +22,10 @@ sections:
         ### Football
 
         - ![Letter of Commendation, Odesa Regional Football Association](/awards/oofa-2022-commendation.jpg) Letter of Commendation from the Odesa Regional Football Association for cooperation in the training of football coaches, 2022
+
+        ### Massage
+
+        - ![Judge's diploma, 1st Odesa Open SPA Massage Championship, 2013](/awards/spa-2013-judge-diploma.jpg) Judge of the 1st Odesa Open SPA Massage Championship (South Ukrainian National Pedagogical University named after K. D. Ushynsky, Odesa, 14–15 March 2013)
     design:
       columns: '1'
 ---
