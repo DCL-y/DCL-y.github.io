@@ -1,6 +1,6 @@
 ---
 title: Publications
-description: 'Publications of Oleksandr P. Romanchuk: journal articles (Scopus, Web of Science, NBUV), monographs, teaching editions, patents, conference proceedings, abstracts, presentations and research datasets.'
+description: 'Publications of Oleksandr P. Romanchuk: journal articles (Scopus, Web of Science, NBUV), monographs, teaching editions, patents, conference proceedings, abstracts and presentations.'
 cms_exclude: true
 type: landing
 aliases:
@@ -23,7 +23,6 @@ sections:
         5. **[Conference proceedings](/conferences/)** — proceedings of the Odesa conferences (2010–2016)
         6. **[Conference abstracts](/publications/abstracts/)** — 327 abstracts and short conference papers, 1997–2025
         7. **[Presentations](/talks/)** — conference talks and posters, with PDFs
-        8. **[Research datasets](/datasets/)** — open data and analysis code in Mendeley Data (5 datasets, 2026)
     design:
       columns: '1'
 ---
