@@ -48,6 +48,12 @@ links:
   - icon: academicons/researchgate
     url: https://www.researchgate.net/profile/Oleksandr-Romanchuk
     label: ResearchGate
+  - icon: academicons/academia
+    url: https://vdu.academia.edu/OleksandrRomanchuk
+    label: Academia.edu
+  - icon: academic-cap
+    url: https://nauka.gov.ua/researchers/rs.oMpCWYya/
+    label: НСДУ
   - icon: brands/github
     url: https://github.com/DCL-y
     label: GitHub
