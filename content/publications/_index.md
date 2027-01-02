@@ -13,7 +13,7 @@ sections:
       subtitle: ''
       text: |-
         1. **[Journal articles](/publications/articles/)** — 234 articles, each listed once:
-           [indexed in Scopus](/publications/articles/#scopus) (46) ·
+           [indexed in Scopus](/publications/articles/#scopus) (42 + 4 pending) ·
            [in Web of Science](/publications/articles/#wos) (17) ·
            [in the Vernadsky National Library of Ukraine](/publications/articles/#nbuv) (22) ·
            [other journals and Zenodo](/publications/articles/#other) (149)
